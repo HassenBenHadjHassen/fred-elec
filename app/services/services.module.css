@@ -53,23 +53,6 @@
   transform: translateX(3px);
 }
 
-.detailBack {
-  margin-bottom: 2rem;
-}
-
-.detailImage {
-  position: relative;
-}
-
-.detailTitle {
-  margin-bottom: 1rem;
-  font-size: clamp(2rem, 4vw, 3rem);
-}
-
-.detailAction {
-  margin-top: 2.5rem;
-}
-
 @media (max-width: 767px) {
   .grid:global(.grid-3) {
     grid-template-columns: minmax(0, 1fr);
