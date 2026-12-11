@@ -1,5 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
+import { ServiceText } from "@/app/_components/ServiceLink";
 import { services } from "./_lib/catalog";
 import styles from "./services.module.css";
 
@@ -23,7 +24,7 @@ export default function ServicesGrid() {
                 </div>
                 <div className="card-body">
                   <h2 className={styles.cardTitle}>{service.title}</h2>
-                  <p>{service.summary}</p>
+                  <p><ServiceText text={service.summary} /></p>
                   <Link href={`/${service.slug}`} className={`card-link ${styles.cardCta}`}>
                     {service.detailsLabel}
                     <span className={styles.cardCtaArrow} aria-hidden="true">

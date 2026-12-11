@@ -1,8 +1,9 @@
 import StructuredData from "@/app/_components/structured-data";
+import ServiceLink from "@/app/_components/ServiceLink";
 import { pageStructuredData } from "@/app/_lib/page-structured-data";
 import ContactForm from "./ContactForm";
 import FaqAccordion from "./FaqAccordion";
-import faqItems from "./faq-items.json";
+import faqItems from "./faq-items";
 
 export { metadata } from "./metadata";
 
@@ -45,8 +46,11 @@ function ContactHeader() {
           Un projet électrique ?
         </h1>
         <p className="lead-p">
-          N&apos;hésitez pas à nous contacter par téléphone pour un dépannage ou à nous envoyer
-          votre demande de devis via le formulaire ci-dessous.
+          Votre installation est en panne ? Appelez-moi directement pour une{" "}
+          <ServiceLink service="depannage-electrique-urgence">
+            intervention électrique d’urgence
+          </ServiceLink>
+          . Pour un devis, décrivez votre projet dans le formulaire ci-dessous.
         </p>
       </div>
     </section>
@@ -65,8 +69,12 @@ function ContactDetails({ initialSubject }: { initialSubject: string }) {
               <span className="text-blue italic font-normal">Zone d&apos;intervention</span>.
             </h2>
             <p className="contact-intro">
-              Basé à Brive-la-Gaillarde, j&apos;interviens rapidement sur site pour tous vos
-              chantiers résidentiels, tertiaires et industriels.
+              Basé à Brive-la-Gaillarde, je me déplace pour vos chantiers résidentiels, tertiaires
+              et industriels. Si vous prévoyez de{" "}
+              <ServiceLink service="renovation-electrique">
+                refaire l’électricité d’un logement
+              </ServiceLink>
+              , indiquez les pièces concernées dans votre demande.
             </p>
             <div className="contact-info-list">
               <div className="contact-item-box">

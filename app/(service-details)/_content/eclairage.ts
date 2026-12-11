@@ -16,7 +16,11 @@ export const eclairage: ServiceLandingContent = {
   presentation: {
     title: "Placer la lumière là où elle vous sert",
     paragraphs: [
-      "À Brive, Malemort ou Ussac, les contraintes d’une rénovation de séjour diffèrent de celles d’une terrasse déjà dallée. À l’intérieur, l’accès au plafond et la position des commandes déterminent les possibilités. À l’extérieur, je vérifie le passage des câbles, les distances et l’exposition à la pluie.",
+      [
+        "À Brive, Malemort ou Ussac, la ",
+        { service: "renovation-electrique", label: "rénovation électrique d’un séjour" },
+        " peut être l’occasion de déplacer les commandes ou d’ajouter des points au plafond, selon l’accès disponible. Sur une terrasse déjà dallée, je vérifie le passage des câbles, les distances et l’exposition à la pluie.",
+      ],
       "Avant la pose, nous distinguons l’éclairage de travail, l’ambiance et le balisage. Ce choix évite par exemple d’éclairer trop fortement une terrasse alors que seuls des accès ou quelques marches ont besoin d’être visibles.",
     ],
     topics: [
@@ -39,8 +43,11 @@ export const eclairage: ServiceLandingContent = {
   },
   pricing: {
     title: "Budget indicatif pour un éclairage LED",
-    explanation:
-      "Le nombre de points, le modèle de luminaire et les nouveaux câbles changent le coût. Une pose sur un point accessible et un éclairage de jardin avec une nouvelle liaison se chiffrent différemment.",
+    explanation: [
+      "Le coût dépend du nombre de points lumineux, des luminaires et des câbles à poser. Remplacer un luminaire sur une sortie accessible demande moins de travaux que de tirer une ligne jusqu’au jardin. Vous pouvez aussi prévoir l’éclairage dans le devis des ",
+      { service: "installations-electriques-neuves-extensions", label: "travaux électriques d’une extension" },
+      ".",
+    ],
     rows: [
       {
         intervention: "Spot LED encastré",
@@ -80,8 +87,11 @@ export const eclairage: ServiceLandingContent = {
       {
         icon: "calendar",
         title: "Réservez la visite",
-        description:
-          "Je repère le support, les alimentations et les passages, puis nous convenons de la pose.",
+        description: [
+          "Je repère les supports, les alimentations et les passages de câbles. Si je constate un défaut, je vous indique si une ",
+          { service: "mise-en-conformite-electrique", label: "mise en sécurité du circuit d’éclairage" },
+          " est nécessaire avant la pose.",
+        ],
       },
       {
         icon: "light",
@@ -132,7 +142,10 @@ export const eclairage: ServiceLandingContent = {
   related: ["installations-electriques-neuves-extensions", "renovation-electrique"],
   conversion: {
     title: "Quelle pièce ou quel accès souhaitez-vous éclairer ?",
-    description:
-      "Décrivez les zones à éclairer et les luminaires envisagés. Si vous avez un plan ou des photos, préparez-les pour notre échange sur les points et les commandes à prévoir.",
+    description: [
+      "Décrivez les zones à éclairer et les luminaires envisagés. Si vous comptez aussi ",
+      { service: "courant-fort-courant-faible", label: "câbler un interphone à l’entrée" },
+      ", signalez-le pour que nous puissions étudier ensemble les passages de câbles. Un plan ou des photos faciliteront l’échange.",
+    ],
   },
 };

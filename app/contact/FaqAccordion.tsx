@@ -1,8 +1,10 @@
 "use client";
 
 import { useEffect, useId, useRef, useState } from "react";
+import { ServiceText } from "@/app/_components/ServiceLink";
+import type { ServiceCopy } from "@/app/services/_lib/catalog";
 
-type Question = { question: string; answer: string };
+type Question = { question: string; answer: ServiceCopy };
 
 function FaqItem({
   item,
@@ -57,6 +59,7 @@ function FaqItem({
         className="faq-a"
         ref={answer}
         aria-hidden={!open}
+        inert={!open}
         style={{
           maxHeight: open ? undefined : 0,
           overflow: "hidden",
@@ -64,7 +67,7 @@ function FaqItem({
         }}
       >
         <div className="faq-a-inner">
-          <p>{item.answer}</p>
+          <p><ServiceText text={item.answer} /></p>
         </div>
       </div>
     </div>

@@ -17,7 +17,11 @@ export const renovation: ServiceLandingContent = {
     title: "Rénover l’électricité sans multiplier les reprises",
     paragraphs: [
       "Dans une maison ancienne à Brive ou dans un logement à Malemort, le devis dépend autant des murs et des gaines réutilisables que du nombre de prises à ajouter. Une cuisine avec une nouvelle implantation peut nécessiter plusieurs circuits dédiés, même si les autres pièces restent en place.",
-      "La visite sert à distinguer les défauts de sécurité des améliorations de confort. Pour un logement occupé, nous convenons des zones accessibles et des périodes de coupure. Si des murs doivent être ouverts, les reprises de finition sont précisées avant le chantier.",
+      [
+        "La visite sert à distinguer les travaux de ",
+        { service: "mise-en-conformite-electrique", label: "mise en sécurité de l’installation" },
+        " des améliorations de confort. Si le logement reste occupé, nous convenons des zones accessibles et des périodes de coupure. Si des murs doivent être ouverts, les reprises de finition sont précisées avant le chantier.",
+      ],
     ],
     topics: [
       {
@@ -39,8 +43,11 @@ export const renovation: ServiceLandingContent = {
   },
   pricing: {
     title: "Budget d’une rénovation électrique",
-    explanation:
-      "Le coût dépend de la surface réellement touchée, de l’état du réseau et des reprises de finition. Une cuisine ou une salle d’eau se chiffre par poste, car les besoins varient trop pour appliquer une moyenne au m² à la pièce.",
+    explanation: [
+      "Le coût dépend de la surface concernée, de l’état des circuits et des reprises de finition. Pour une cuisine ou une salle d’eau, je chiffre les travaux poste par poste. Si vous prévoyez aussi ",
+      { service: "installations-electriques-neuves-extensions", label: "l’installation électrique d’une extension" },
+      ", le devis tient compte des équipements à raccorder et de la liaison avec le tableau.",
+    ],
     rows: [
       {
         intervention: "Rénovation partielle",
@@ -72,7 +79,11 @@ export const renovation: ServiceLandingContent = {
       {
         icon: "request",
         title: "Listez les pièces",
-        description: "Décrivez sur le site les pièces à rénover et les équipements à ajouter.",
+        description: [
+          "Décrivez les pièces à rénover et les équipements à ajouter. Si vous souhaitez revoir votre ",
+          { service: "eclairage-led-interieur-exterieur", label: "éclairage intérieur" },
+          ", indiquez les zones qui manquent de lumière ou les commandes que vous aimeriez déplacer.",
+        ],
       },
       {
         icon: "phone",
@@ -126,8 +137,11 @@ export const renovation: ServiceLandingContent = {
     },
     {
       question: "La remise en peinture est-elle incluse après l’ouverture des murs ?",
-      answer:
-        "Les reprises de finition sont à préciser au devis. Si vous avez déjà un peintre ou un plaquiste, indiquez son planning pour organiser la pose des réseaux avant ses travaux.",
+      answer: [
+        "Le devis précise les reprises de finition prévues. Si le chantier comprend des ",
+        { service: "courant-fort-courant-faible", label: "prises RJ45 ou d’autres liaisons réseau" },
+        ", indiquez les dates prévues pour les travaux de peinture ou de plâtrerie. Je pourrai ainsi organiser le passage des câbles avant les finitions.",
+      ],
     },
   ],
   related: ["mise-en-conformite-electrique", "eclairage-led-interieur-exterieur"],

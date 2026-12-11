@@ -1,5 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
+import ServiceLink from "../_components/ServiceLink";
 
 export default function About() {
   return (
@@ -35,11 +36,14 @@ export default function About() {
                 sécurité.
               </h2>
               <p className="about-desc">
-                Basé à <strong>Brive-la-Gaillarde</strong>, j&apos;accompagne les particuliers et
-                professionnels dans tous leurs travaux d&apos;électricité générale. Titulaire des
-                habilitations nécessaires et couvert par une <strong>assurance décennale</strong>,
-                je garantis des interventions conformes aux exigences de la norme{" "}
-                <strong>NF C 15-100</strong>.
+                Basé à <strong>Brive-la-Gaillarde</strong>, j’accompagne les particuliers et les
+                professionnels dans leurs travaux d’électricité, notamment pour{" "}
+                <ServiceLink service="mise-en-conformite-electrique">
+                  mettre en sécurité une installation ancienne
+                </ServiceLink>
+                . Je dispose des habilitations nécessaires et d’une{" "}
+                <strong>assurance décennale</strong>. Mes interventions respectent les exigences
+                de la norme <strong>NF C 15-100</strong>.
               </p>
               <div className="about-bullets-list">
                 <div className="about-bullet-li">

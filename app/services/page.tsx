@@ -1,4 +1,5 @@
 import StructuredData from "@/app/_components/structured-data";
+import ServiceLink from "@/app/_components/ServiceLink";
 import { pageImages } from "@/app/_lib/page-images";
 import { pageStructuredData } from "@/app/_lib/page-structured-data";
 import ServicesGrid from "./ServicesGrid";
@@ -36,8 +37,11 @@ function ServicesHeader() {
         </h1>{" "}
         {"// "}
         <p className="lead-p" style={{ margin: "0 auto" }}>
-          Que ce soit pour un dépannage urgent, une rénovation complète ou le déploiement de
-          technologies connectées, j&apos;interviens avec rigueur et professionnalisme.
+          J’interviens aussi bien pour une panne que pour la{" "}
+          <ServiceLink service="renovation-electrique">
+            rénovation électrique d’un logement
+          </ServiceLink>
+          . Je peux aussi équiper vos locaux en prises réseau, en interphonie ou en alarme.
         </p>
       </div>
     </section>
@@ -56,8 +60,11 @@ function ServicesEmergency() {
             </span>
             <h2>Une urgence électrique à Brive ?</h2>
             <p>
-              J&apos;interviens dans l&apos;heure pour sécuriser vos équipements et rétablir
-              l&apos;électricité à votre domicile ou commerce.
+              Pour un{" "}
+              <ServiceLink service="depannage-electrique-urgence">
+                dépannage d’urgence à domicile ou dans votre commerce
+              </ServiceLink>
+              , j’interviens dans l’heure pour sécuriser vos équipements et rétablir le courant.
             </p>
           </div>
           <a href="tel:0685277580" className="urg-link-card">

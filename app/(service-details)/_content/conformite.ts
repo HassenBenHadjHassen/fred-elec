@@ -17,7 +17,11 @@ export const conformite: ServiceLandingContent = {
     title: "Commencer par les risques mis en évidence",
     paragraphs: [
       "À Brive-la-Gaillarde et dans les communes alentour, je peux prendre comme point de départ un diagnostic de vente, un tableau à fusibles ou une anomalie découverte pendant des travaux. Apportez le rapport si vous l’avez. Il aide à cibler les contrôles, même si une visite reste nécessaire pour chiffrer les corrections.",
-      "Une mise en sécurité et une rénovation complète ont des périmètres différents. Par exemple, le remplacement du tableau peut améliorer les protections, alors qu’un défaut de terre ou un circuit dégradé demande des travaux supplémentaires. Le devis indique les points repris et les éléments qui nécessitent un projet distinct.",
+      [
+        "Remplacer un tableau peut améliorer les protections. Un défaut de terre ou un circuit dégradé peut demander des travaux supplémentaires. Le devis distingue les corrections prioritaires des travaux qui relèvent d’une ",
+        { service: "renovation-electrique", label: "rénovation plus complète de l’installation" },
+        ".",
+      ],
     ],
     topics: [
       {
@@ -39,8 +43,11 @@ export const conformite: ServiceLandingContent = {
   },
   pricing: {
     title: "Prix indicatifs d’un changement de tableau",
-    explanation:
-      "La taille du coffret, le nombre de circuits à repérer et l’état du réseau influencent le coût. Les exemples ci-dessous concernent le remplacement d’un tableau. La reprise de terre ou le remplacement de circuits se chiffrent séparément selon le constat.",
+    explanation: [
+      "La taille du coffret, le nombre de circuits à repérer et l’état de l’installation influencent le coût. Les exemples ci-dessous concernent le remplacement d’un tableau. La reprise de la terre et le remplacement de circuits se chiffrent selon les défauts constatés. Si le tableau doit aussi alimenter une ",
+      { service: "installations-electriques-neuves-extensions", label: "extension ou une dépendance à équiper" },
+      ", le devis tient compte des nouveaux besoins.",
+    ],
     rows: [
       {
         intervention: "Tableau 2 rangées",
@@ -81,8 +88,11 @@ export const conformite: ServiceLandingContent = {
       {
         icon: "phone",
         title: "Précisons les priorités",
-        description:
-          "Nous faisons le point sur les anomalies, le logement et les travaux déjà prévus.",
+        description: [
+          "Nous faisons le point sur les anomalies et les travaux déjà prévus. Si vous ajoutez de nouvelles machines, je vérifie s’il faut ",
+          { service: "courant-fort-courant-faible", label: "adapter les circuits de puissance" },
+          ".",
+        ],
       },
       {
         icon: "clipboard",
@@ -137,7 +147,10 @@ export const conformite: ServiceLandingContent = {
   related: ["renovation-electrique", "depannage-electrique-urgence"],
   conversion: {
     title: "Vous avez un rapport ou un tableau à vérifier ?",
-    description:
-      "Précisez les anomalies, la commune et votre échéance. Je vous indique les contrôles à faire et les travaux à chiffrer en priorité.",
+    description: [
+      "Précisez les anomalies, votre commune et votre échéance. Je vous indique les contrôles et les travaux à prévoir en priorité. Si votre installation est déjà en panne, appelez-moi directement pour une ",
+      { service: "depannage-electrique-urgence", label: "intervention de dépannage" },
+      ".",
+    ],
   },
 };

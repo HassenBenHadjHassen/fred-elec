@@ -13,7 +13,11 @@ export const depannage: ServiceLandingContent = {
     title: "Du premier symptôme à la remise en service",
     paragraphs: [
       "Une coupure dans une seule pièce, sur plusieurs circuits ou dans tout le quartier ne se traite pas de la même façon. À Brive-la-Gaillarde, Malemort et Ussac, indiquez dès l’appel ce qui fonctionne encore et depuis quand. Je peux ainsi distinguer une panne à rechercher dans le logement d’un incident qui relève du réseau public.",
-      "Sur place, je contrôle les protections, les prises et le circuit concerné. Si la réparation ne peut pas être terminée lors de la visite, je vous explique quelle partie de l’installation peut rester en service et les suites à prévoir.",
+      [
+        "Sur place, je contrôle les protections, les prises et le circuit concerné. Si la réparation exige un autre passage, je vous explique ce qui peut rester en service et vous indique si une ",
+        { service: "mise-en-conformite-electrique", label: "mise en sécurité du tableau ou des circuits" },
+        " est à prévoir.",
+      ],
     ],
     topics: [
       {
@@ -35,8 +39,11 @@ export const depannage: ServiceLandingContent = {
   },
   pricing: {
     title: "Combien coûte un dépannage électrique à Brive ?",
-    explanation:
-      "Le devis dépend du déplacement, du créneau, du temps de recherche et des pièces nécessaires. Un défaut accessible sur une prise et une panne intermittente au tableau demandent des investigations différentes.",
+    explanation: [
+      "Le devis dépend du déplacement, du créneau, du temps de recherche et des pièces nécessaires. Un défaut sur une prise accessible se repère généralement plus vite qu’une panne intermittente au tableau. Si plusieurs circuits sont vétustes, je distingue le coût du dépannage de celui d’une éventuelle ",
+      { service: "renovation-electrique", label: "rénovation des circuits concernés" },
+      ".",
+    ],
     rows: [
       {
         intervention: "Recherche de panne",
@@ -68,7 +75,11 @@ export const depannage: ServiceLandingContent = {
       {
         icon: "request",
         title: "Décrivez la panne",
-        description: "Envoyez votre demande avec la commune, le symptôme et les pièces touchées.",
+        description: [
+          "Indiquez la commune, les pièces touchées et ce que vous avez constaté. Si la coupure concerne ",
+          { service: "courant-fort-courant-faible", label: "l’alimentation électrique d’un atelier" },
+          ", précisez quelles machines se sont arrêtées.",
+        ],
       },
       {
         icon: "phone",
@@ -110,8 +121,11 @@ export const depannage: ServiceLandingContent = {
     },
     {
       question: "Que préparer avant l’arrivée de l’électricien ?",
-      answer:
-        "Laissez l’accès au tableau dégagé. Notez l’heure de la panne, les pièces touchées et les appareils utilisés à ce moment-là. Ces informations suffisent pour préparer la visite.",
+      answer: [
+        "Dégagez l’accès au tableau. Notez l’heure de la panne, les pièces touchées et les appareils en marche à ce moment-là. Si seul votre ",
+        { service: "eclairage-led-interieur-exterieur", label: "éclairage de jardin" },
+        " est concerné, indiquez si le défaut apparaît après la pluie.",
+      ],
     },
     {
       question: "Le courant sera-t-il rétabli dès la première visite ?",

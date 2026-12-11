@@ -1,5 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
+import ServiceLink from "../_components/ServiceLink";
 
 export default function EmergencyCallout() {
   return (
@@ -20,8 +21,11 @@ export default function EmergencyCallout() {
         </span>
         <h2 className="urg-h2">Besoin d&apos;un dépannage électrique immédiat ?</h2>
         <p className="urg-p">
-          Une panne générale, un tableau qui fume ou un court-circuit dangereux ? Pas de panique.
-          J&apos;interviens dans les plus brefs délais sur Brive-la-Gaillarde et ses environs.
+          Une coupure de courant, un court-circuit ou un tableau qui fume ? Pour un{" "}
+          <ServiceLink service="depannage-electrique-urgence">
+            dépannage électrique en urgence
+          </ServiceLink>
+          , appelez-moi directement. J’interviens au plus vite à Brive-la-Gaillarde et dans les environs.
         </p>
         <div className="urg-actions">
           <a href="tel:0685277580" className="btn-primary-light">

@@ -1,5 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
+import ServiceLink from "../_components/ServiceLink";
 
 export default function Hero() {
   return (
@@ -28,9 +29,12 @@ export default function Hero() {
           </span>
         </h1>
         <p className="hero-sub">
-          Besoin d&apos;un dépannage ou d&apos;un projet électrique ?{" "}
-          <em>Intervention rapide 24h/7j</em> — Installations neuves, rénovations complètes et mise
-          aux normes à Brive et dans un rayon de 40 km.
+          À Brive et dans un rayon de 40 km, je réalise vos{" "}
+          <ServiceLink service="installations-electriques-neuves-extensions">
+            installations électriques neuves
+          </ServiceLink>
+          , vos rénovations et vos mises aux normes. En cas de panne, j’interviens{" "}
+          <em>rapidement, 24 h/24 et 7 j/7</em>.
         </p>
         <div className="hero-actions">
           <a href="tel:0685277580" className="btn-primary-light">

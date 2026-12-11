@@ -1,4 +1,4 @@
-import type { Service, ServiceSlug } from "@/app/services/_lib/catalog";
+import type { Service, ServiceCopy, ServiceSlug } from "@/app/services/_lib/catalog";
 
 type LandingLink = { slug: string; title: string };
 
@@ -21,9 +21,9 @@ export type ServiceIconName =
   | "network"
   | "check";
 
-type Topic = { title: string; description: string };
+type Topic = { title: string; description: ServiceCopy };
 type Step = Topic & { icon: ServiceIconName };
-type Question = { question: string; answer: string };
+type Question = { question: string; answer: ServiceCopy };
 type PriceRow = { intervention: string; scope: string; estimate?: string };
 
 export type ServiceLandingContent = {
@@ -35,18 +35,18 @@ export type ServiceLandingContent = {
   benefits: readonly string[];
   presentation: {
     title: string;
-    paragraphs: readonly string[];
+    paragraphs: readonly ServiceCopy[];
     topics: readonly Topic[];
     references?: readonly { name: string; href: string }[];
   };
   coverage?: {
     title: string;
-    introduction: string;
+    introduction: ServiceCopy;
     areas: readonly string[];
   };
   pricing: {
     title: string;
-    explanation: string;
+    explanation: ServiceCopy;
     rows: readonly PriceRow[];
     source?: { name: string; href: string; context: string };
   };

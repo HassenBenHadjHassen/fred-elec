@@ -21,7 +21,11 @@ export const localContent: Record<LocalElectricianSlug, ServiceLandingContent> =
       title: "Adapter l’électricité au logement ou à l’activité",
       paragraphs: [
         "La commune de Malemort réunit Malemort-sur-Corrèze et Venarsal. Le code postal 19360 peut apparaître avec l’un de ces noms. Indiquez la rue, le secteur et les modalités d’accès dans votre demande, surtout si le tableau se trouve dans une partie commune ou en arrière-boutique.",
-        "Si vous réaménagez un commerce avenue Marie et Pierre Curie, recensez ce qui doit continuer à fonctionner pendant les travaux. L’éclairage de vente, la caisse et le froid commercial ne présentent pas les mêmes contraintes de coupure. Cette liste aide à définir les circuits à reprendre et le créneau de travaux.",
+        [
+          "Si vous réaménagez un commerce avenue Marie et Pierre Curie, listez les équipements qui doivent rester en service pendant les travaux. Une coupure n’a pas les mêmes conséquences pour la caisse, le froid commercial ou ",
+          { service: "eclairage-led-interieur-exterieur", label: "l’éclairage de votre surface de vente" },
+          ". Cette liste aide à choisir les circuits à reprendre et le créneau des travaux.",
+        ],
       ],
       topics: [
         {
@@ -53,8 +57,11 @@ export const localContent: Record<LocalElectricianSlug, ServiceLandingContent> =
     },
     coverage: {
       title: "Nos zones d’intervention à Malemort",
-      introduction:
-        "De Malemort-sur-Corrèze à Venarsal, j’interviens dans les logements et les commerces pour dépanner une installation, reprendre un tableau ou ajouter des prises. Si une coupure doit être planifiée dans votre commerce, indiquez vos horaires dès la demande de devis.",
+      introduction: [
+        "De Malemort-sur-Corrèze à Venarsal, j’interviens dans les logements et les commerces pour dépanner une installation, ",
+        { service: "mise-en-conformite-electrique", label: "sécuriser un tableau ancien" },
+        " ou ajouter des prises. Indiquez les horaires de votre commerce dès la demande de devis pour que nous puissions prévoir la coupure au moment le moins gênant pour votre activité.",
+      ],
       // PLU de Malemort-sur-Corrèze, rapport de présentation (bourg élargi) et règlement graphique, planche 1.
       areas: [
         "Le bourg de Malemort-sur-Corrèze",
@@ -67,8 +74,11 @@ export const localContent: Record<LocalElectricianSlug, ServiceLandingContent> =
     },
     pricing: {
       title: "Repères de prix pour vos travaux à Malemort",
-      explanation:
-        "Le prix d’une visite de dépannage dépend de la recherche et des pièces. Pour un aménagement, le nombre de points ne suffit pas : le cheminement des câbles, les protections disponibles et le temps de coupure font aussi varier le devis.",
+      explanation: [
+        "Le prix d’un ",
+        { service: "depannage-electrique-urgence", label: "dépannage après une coupure ou un court-circuit" },
+        " dépend du temps nécessaire pour trouver la panne et des pièces à remplacer. Pour un aménagement, le devis tient compte du nombre de prises ou de points lumineux, du passage des câbles, des protections disponibles et de la durée de la coupure.",
+      ],
       rows: [
         {
           intervention: "Recherche d’un défaut électrique",
@@ -116,7 +126,11 @@ export const localContent: Record<LocalElectricianSlug, ServiceLandingContent> =
         {
           icon: "bolt",
           title: "Faites réaliser les travaux",
-          description: "Je répare le circuit ou réalise les modifications que vous avez validées.",
+          description: [
+            "Je répare le circuit concerné ou réalise les modifications validées ensemble si vous avez choisi de ",
+            { service: "renovation-electrique", label: "rénover l’électricité pièce par pièce" },
+            ".",
+          ],
         },
         {
           icon: "check",
@@ -193,8 +207,11 @@ export const localContent: Record<LocalElectricianSlug, ServiceLandingContent> =
       topics: [
         {
           title: "Garage, atelier ou extension",
-          description:
-            "Je vérifie la capacité du tableau principal et le trajet jusqu’au bâtiment. Nous listons les prises, lumières et appareils à prévoir avant de chiffrer la liaison.",
+          description: [
+            "Avant d’",
+            { service: "installations-electriques-neuves-extensions", label: "équiper un garage ou une dépendance" },
+            ", je vérifie la capacité du tableau principal et le trajet jusqu’au bâtiment. Nous listons les prises, les points lumineux et les appareils à prévoir avant de chiffrer la liaison.",
+          ],
         },
         {
           title: "Éclairage de l’entrée ou d’une allée",
@@ -227,8 +244,11 @@ export const localContent: Record<LocalElectricianSlug, ServiceLandingContent> =
     },
     pricing: {
       title: "Budget indicatif à Saint-Pantaléon-de-Larche",
-      explanation:
-        "Pour une dépendance ou un éclairage de jardin, le prix dépend notamment de la longueur de câble, du passage disponible et des protections nécessaires. Le devis précise les fournitures et les éventuels travaux de passage.",
+      explanation: [
+        "Pour alimenter une dépendance ou installer un ",
+        { service: "eclairage-led-interieur-exterieur", label: "éclairage LED le long d’une allée" },
+        ", le prix dépend notamment de la longueur du câble, des passages disponibles et des protections nécessaires. Le devis précise le matériel et les travaux à prévoir pour faire passer les câbles.",
+      ],
       rows: [
         {
           intervention: "Alimentation d’un garage ou d’un atelier",
@@ -266,8 +286,11 @@ export const localContent: Record<LocalElectricianSlug, ServiceLandingContent> =
         {
           icon: "phone",
           title: "Définissons les besoins",
-          description:
-            "Je vous rappelle pour comparer vos usages et les passages qui existent déjà.",
+          description: [
+            "Je vous rappelle pour préciser les équipements à alimenter et les passages de câbles déjà disponibles. Si vous souhaitez aussi ",
+            { service: "courant-fort-courant-faible", label: "raccorder l’atelier à votre réseau informatique" },
+            ", nous prévoyons cette liaison dès le repérage.",
+          ],
         },
         {
           icon: "calendar",
@@ -317,8 +340,11 @@ export const localContent: Record<LocalElectricianSlug, ServiceLandingContent> =
       },
       {
         question: "Quel délai pour une visite au Roc ou à Bernou ?",
-        answer:
-          "Donnez le lieu-dit, les conditions d’accès et le type de demande. Le créneau dépend des disponibilités et de l’urgence constatée. Si une panne immobilise l’installation, appelez directement pour connaître le prochain passage.",
+        answer: [
+          "Précisez le lieu-dit, les conditions d’accès et les travaux souhaités. Le créneau dépend de mes disponibilités et de l’urgence de la situation. Si votre installation est à l’arrêt, appelez-moi pour organiser la ",
+          { service: "depannage-electrique-urgence", label: "recherche de la panne et la remise en service" },
+          ".",
+        ],
       },
     ],
     related: [

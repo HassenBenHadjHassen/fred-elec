@@ -2,6 +2,7 @@
 
 import Image from "next/image";
 import { useState } from "react";
+import ServiceLink from "../_components/ServiceLink";
 import { portfolioImageSizes } from "../_lib/page-images";
 import { filters, projects } from "./gallery-items.json";
 import styles from "./gallery.module.css";
@@ -47,7 +48,17 @@ export default function ProjectGallery() {
                 <div className={`portfolio-overlay ${styles.caption}`}>
                   <span className="portfolio-cat">{label}</span>
                   <h2 className="portfolio-title">{title}</h2>
-                  <span className={styles.city}>{city}</span>
+                  {src === "/assets/TGBT.jpg" ? (
+                    <p className={styles.city}>
+                      {city}. Ce tableau dessert les{" "}
+                      <ServiceLink service="courant-fort-courant-faible">
+                        circuits de puissance
+                      </ServiceLink>
+                      .
+                    </p>
+                  ) : (
+                    <span className={styles.city}>{city}</span>
+                  )}
                 </div>
               </div>
             </li>

@@ -17,7 +17,11 @@ export const installationNeuve: ServiceLandingContent = {
     title: "Prévoir les circuits avant de fermer les cloisons",
     paragraphs: [
       "Le bon moment pour établir le plan électrique est celui où la cuisine, les pièces d’eau et les équipements sont déjà définis. Sur un chantier à Brive, à Ussac ou à Larche, préparez vos plans et indiquez quand les cloisons seront fermées. Je peux ainsi réserver les passages accessibles et caler les interventions avec le plaquiste ou le constructeur.",
-      "Pour une extension, je vérifie d’abord ce que l’installation existante peut accepter. L’ajout de prises dans une chambre et l’alimentation d’un atelier extérieur n’impliquent pas les mêmes protections ni le même cheminement.",
+      [
+        "Pour une extension, je vérifie si le tableau existant peut accueillir les nouveaux circuits ou s’il faut d’abord ",
+        { service: "mise-en-conformite-electrique", label: "remplacer les protections du tableau" },
+        ". Les protections et le passage des câbles diffèrent selon qu’il s’agit d’ajouter des prises dans une chambre ou d’alimenter un atelier extérieur.",
+      ],
     ],
     topics: [
       {
@@ -39,8 +43,11 @@ export const installationNeuve: ServiceLandingContent = {
   },
   pricing: {
     title: "Budget indicatif d’une installation neuve",
-    explanation:
-      "La surface donne un premier repère. Le nombre de points, les circuits spécialisés, les équipements et l’accès aux gaines déterminent le montant du devis. Les démarches de raccordement se prévoient séparément.",
+    explanation: [
+      "La surface donne un premier repère. Le nombre de prises et de points lumineux, les circuits spécialisés, les équipements et l’accès aux gaines déterminent le montant du devis. Si le chantier comprend aussi une ",
+      { service: "renovation-electrique", label: "rénovation électrique de la partie existante" },
+      ", l’état des circuits à reprendre entre en jeu. Les démarches de raccordement se prévoient séparément.",
+    ],
     rows: [
       {
         intervention: "Maison neuve sans chauffage électrique",
@@ -78,7 +85,11 @@ export const installationNeuve: ServiceLandingContent = {
       {
         icon: "phone",
         title: "Précisez vos équipements",
-        description: "Nous listons les besoins de chaque pièce et les circuits dédiés.",
+        description: [
+          "Nous listons les besoins de chaque pièce et les circuits dédiés. C’est le moment de définir ",
+          { service: "eclairage-led-interieur-exterieur", label: "l’emplacement des luminaires et leurs commandes" },
+          " avant de fermer les cloisons.",
+        ],
       },
       {
         icon: "calendar",
@@ -121,8 +132,11 @@ export const installationNeuve: ServiceLandingContent = {
     },
     {
       question: "Quelles informations indiquer dans la demande de devis ?",
-      answer:
-        "Indiquez la commune, le type de construction, les équipements prévus et les dates du chantier. Si vous avez un plan coté, gardez-le à portée de main pour notre échange.",
+      answer: [
+        "Indiquez la commune, le type de construction, les équipements prévus et les dates du chantier. Si vous souhaitez un ",
+        { service: "courant-fort-courant-faible", label: "réseau de prises RJ45" },
+        ", signalez les pièces à desservir. Si vous avez un plan coté, gardez-le à portée de main pour notre échange.",
+      ],
     },
     {
       question: "Qui s’occupe de préparer la mise en service ?",

@@ -1,5 +1,6 @@
 import Link from "next/link";
 import StructuredData from "@/app/_components/structured-data";
+import ServiceLink from "@/app/_components/ServiceLink";
 import { pageImages } from "@/app/_lib/page-images";
 import { pageStructuredData } from "@/app/_lib/page-structured-data";
 import ProjectGallery from "./ProjectGallery";
@@ -34,8 +35,16 @@ function ProjectsHeader() {
           Nos Réalisations &amp; Chantiers Électriques à Brive-la-Gaillarde et en Corrèze.
         </h1>
         <p className="lead-p" style={{ margin: "0 auto" }}>
-          Découvrez quelques exemples de travaux récents effectués chez nos clients particuliers et
-          professionnels à Brive-la-Gaillarde et dans toute la Corrèze.
+          Du{" "}
+          <ServiceLink service="installations-electriques-neuves-extensions">
+            câblage d’une maison neuve
+          </ServiceLink>{" "}
+          au{" "}
+          <ServiceLink service="renovation-electrique">
+            remplacement d’une installation vétuste
+          </ServiceLink>
+          , découvrez des chantiers récents chez des particuliers et des professionnels à Brive-la-Gaillarde
+          et en Corrèze.
         </p>
       </div>
     </section>
@@ -54,8 +63,15 @@ function ProjectsEmergency() {
             </span>
             <h2>Vous avez un projet similaire ?</h2>
             <p>
-              Contactez-moi pour obtenir une étude gratuite et détaillée pour votre maison,
-              appartement ou local professionnel.
+              Vous souhaitez{" "}
+              <ServiceLink service="mise-en-conformite-electrique">
+                sécuriser votre tableau électrique
+              </ServiceLink>{" "}
+              ou{" "}
+              <ServiceLink service="eclairage-led-interieur-exterieur">
+                revoir l’éclairage de vos extérieurs
+              </ServiceLink>
+              {" ?"} Contactez-moi pour une étude gratuite et détaillée.
             </p>
           </div>
           <Link href="/contact" className="urg-link-card">

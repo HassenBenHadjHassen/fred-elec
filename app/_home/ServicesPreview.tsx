@@ -1,5 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
+import ServiceLink from "../_components/ServiceLink";
 
 const imageSizes =
   "(max-width: 580px) calc(100vw - 5rem), (max-width: 1024px) calc(50vw - 4rem), (max-width: 1200px) calc(33vw - 3.5rem), 356px";
@@ -17,8 +18,11 @@ export default function ServicesPreview() {
               </h2>
             </div>
             <p className="lead-p">
-              Du simple dépannage de disjoncteur à la rénovation complète de votre installation, je
-              prends en charge tous vos besoins.
+              Je dépanne les disjoncteurs, rénove les installations électriques et pose des{" "}
+              <ServiceLink service="eclairage-led-interieur-exterieur">
+                éclairages LED à l’intérieur comme à l’extérieur
+              </ServiceLink>
+              .
             </p>
           </div>
           <div className="grid-3 stagger">

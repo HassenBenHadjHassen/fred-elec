@@ -1,5 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
+import { ServiceText } from "@/app/_components/ServiceLink";
 import StructuredData from "@/app/_components/structured-data";
 import FaqAccordion from "@/app/contact/FaqAccordion";
 import { services } from "@/app/services/_lib/catalog";
@@ -87,8 +88,10 @@ function ServiceOverview({ presentation }: Pick<ServiceLandingContent, "presenta
             {presentation.title}
           </h2>
           <div className={styles.overviewCopy}>
-            {presentation.paragraphs.map((paragraph) => (
-              <p key={paragraph}>{paragraph}</p>
+            {presentation.paragraphs.map((paragraph, index) => (
+              <p key={index}>
+                <ServiceText text={paragraph} />
+              </p>
             ))}
           </div>
         </div>
@@ -96,7 +99,7 @@ function ServiceOverview({ presentation }: Pick<ServiceLandingContent, "presenta
           {presentation.topics.map((topic) => (
             <li key={topic.title} className={styles.topic}>
               <h3>{topic.title}</h3>
-              <p>{topic.description}</p>
+              <p><ServiceText text={topic.description} /></p>
             </li>
           ))}
         </ul>
@@ -120,7 +123,7 @@ function LocalCoverage({ coverage }: { coverage: NonNullable<ServiceLandingConte
       <div className="wrap">
         <div className={styles.sectionHeading}>
           <h2 className="h2" id="zones-intervention">{coverage.title}</h2>
-          <p>{coverage.introduction}</p>
+          <p><ServiceText text={coverage.introduction} /></p>
         </div>
         <ul className={styles.coverageGrid} role="list">
           {coverage.areas.map((area) => (
@@ -143,7 +146,7 @@ function ServicePricing({
           <h2 className="h2" id="tarifs">
             {pricing.title}
           </h2>
-          <p>{pricing.explanation}</p>
+          <p><ServiceText text={pricing.explanation} /></p>
         </div>
         <div className={styles.priceCard}>
           <table className={styles.priceTable} role="table" aria-labelledby="tarifs">
@@ -217,7 +220,7 @@ function ServiceProcess({ process }: Pick<ServiceLandingContent, "process">) {
                   <span className="sr-only">Étape {index + 1}. </span>
                   {step.title}
                 </h3>
-                <p>{step.description}</p>
+                <p><ServiceText text={step.description} /></p>
               </div>
             </li>
           ))}
@@ -285,7 +288,7 @@ function ServiceConversion({
       <div className={styles.finalCard}>
         <div>
           <h2 id="demande">{conversion.title}</h2>
-          <p>{conversion.description}</p>
+          <p><ServiceText text={conversion.description} /></p>
         </div>
         <div className={styles.finalActions}>
           <Link href={quoteHref} className={`btn-primary ${styles.primary}`}>

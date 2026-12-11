@@ -17,7 +17,11 @@ export const reseaux: ServiceLandingContent = {
     title: "Distinguer ce qui alimente et ce qui communique",
     paragraphs: [
       "Dans un atelier à Brive ou un bureau aménagé à Ussac, une machine, la box et un poste de travail n’ont pas les mêmes besoins. Une liaison de puissance se dimensionne à partir des équipements. Un point réseau se planifie en fonction du trajet jusqu’au coffret et des postes à raccorder.",
-      "Je vérifie les passages et la place disponible avant de chiffrer. Dans un logement terminé, le réemploi d’une gaine accessible peut limiter les ouvertures. Dans un local occupé, les interventions peuvent être coordonnées avec les périodes où le réseau et les prises sont moins sollicités.",
+      [
+        "Pour ",
+        { service: "installations-electriques-neuves-extensions", label: "équiper un bâtiment neuf ou agrandi" },
+        ", je repère les passages de câbles avant la fermeture des cloisons. Dans un logement terminé, réutiliser une gaine accessible peut éviter d’ouvrir les murs. Si le local reste occupé, nous convenons d’un créneau où le réseau et les prises sont moins sollicités.",
+      ],
     ],
     topics: [
       {
@@ -39,8 +43,11 @@ export const reseaux: ServiceLandingContent = {
   },
   pricing: {
     title: "Prix indicatifs des liaisons électriques et réseau",
-    explanation:
-      "La longueur et l’accessibilité des chemins de câble, le nombre de points et les équipements sont les principaux postes. Une liaison isolée et la reprise d’une baie complète demandent des chiffrages différents.",
+    explanation: [
+      "Le prix dépend principalement du trajet des câbles, du nombre de prises et des équipements à raccorder. Le devis distingue la pose d’une seule liaison, la reprise d’une baie complète et les travaux qui relèvent d’une ",
+      { service: "renovation-electrique", label: "rénovation des circuits électriques existants" },
+      ".",
+    ],
     rows: [
       {
         intervention: "Contrôle d’accès avec liaison RJ45",
@@ -86,8 +93,11 @@ export const reseaux: ServiceLandingContent = {
       {
         icon: "calendar",
         title: "Convenons d’un créneau",
-        description:
-          "La visite permet de repérer le tableau, le coffret et les passages disponibles.",
+        description: [
+          "La visite permet de repérer le tableau, le coffret et les passages disponibles. Avant d’ajouter un circuit de puissance, je vérifie si les protections en place conviennent ou si le ",
+          { service: "mise-en-conformite-electrique", label: "tableau électrique doit être sécurisé" },
+          ".",
+        ],
       },
       {
         icon: "network",
@@ -137,7 +147,10 @@ export const reseaux: ServiceLandingContent = {
   related: ["installations-electriques-neuves-extensions", "mise-en-conformite-electrique"],
   conversion: {
     title: "Prévoyons vos circuits à partir des équipements réels.",
-    description:
-      "Décrivez les postes, les machines ou les accès à raccorder. Avec un plan, je peux repérer les liaisons de puissance et de communication à chiffrer.",
+    description: [
+      "Décrivez les postes, les machines ou les accès à raccorder. Si le projet comprend aussi un ",
+      { service: "eclairage-led-interieur-exterieur", label: "éclairage LED pour vos locaux ou leurs accès" },
+      ", indiquez-le sur le plan pour que je puisse prévoir les liaisons et les commandes à chiffrer.",
+    ],
   },
 };

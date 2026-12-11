@@ -1,4 +1,5 @@
 import StructuredData from "@/app/_components/structured-data";
+import ServiceLink from "@/app/_components/ServiceLink";
 import { pageStructuredData } from "@/app/_lib/page-structured-data";
 
 export { metadata } from "./metadata";
@@ -47,7 +48,11 @@ function LegalContent() {
           <h3>Devis</h3>
           <p>
             Le devis liste l&apos;ensemble des prestations incluses. Le prestataire est libre
-            d&apos;en sous-traiter l&apos;exécution.
+            d&apos;en sous-traiter l&apos;exécution. Pour une{" "}
+            <ServiceLink service="renovation-electrique">
+              rénovation de l’installation électrique
+            </ServiceLink>
+            , le devis précise les circuits et les équipements concernés.
           </p>
           <h3>Mise à disposition</h3>
           <p>
@@ -61,7 +66,12 @@ function LegalContent() {
             Les délais indiqués dans le devis sont indicatifs. Ils ne commencent à courir
             qu&apos;après la prise d&apos;effet, et à partir du moment où le prestataire est en
             possession de toutes les autorisations administratives, documents techniques et pièces
-            prévues dans le devis à fournir par le client.
+            prévues dans le devis à fournir par le client. Avant la pose des cloisons, les plans
+            aident à définir le passage des gaines pour{" "}
+            <ServiceLink service="installations-electriques-neuves-extensions">
+              l’installation électrique d’une construction neuve
+            </ServiceLink>
+            .
           </p>
           <h3>Suspension</h3>
           <p>
@@ -103,7 +113,11 @@ function LegalContent() {
             En cas de modification ou d&apos;ajout de prestations, des conditions d&apos;exécution,
             de décalage dans le démarrage de la prestation / modification du planning contractuel
             s&apos;il n&apos;est pas du fait du prestataire, imprévision, un supplément de prix sera
-            dû.
+            dû. Si vous souhaitez ajouter un{" "}
+            <ServiceLink service="eclairage-led-interieur-exterieur">
+              éclairage de terrasse ou d’allée
+            </ServiceLink>{" "}
+            en cours de chantier, vous pouvez demander au prestataire d’en préciser le coût.
           </p>
           <h3>Paiement</h3>
           <p>
@@ -172,7 +186,12 @@ function LegalContent() {
             jours suivant l&apos;émission de la demande du prestataire. La prise de possession de
             l&apos;ouvrage par le client, même sans complet paiement du prix, a la valeur d&apos;une
             réception sans réserves. Si la réception doit intervenir judiciairement, les frais
-            correspondants seront à la charge exclusive du client.
+            correspondants seront à la charge exclusive du client. Après la{" "}
+            <ServiceLink service="mise-en-conformite-electrique">
+              mise en sécurité d’un tableau électrique
+            </ServiceLink>
+            , la visite de fin de travaux permet de passer en revue les protections installées et
+            les contrôles effectués.
           </p>
           <h3>Cas particulier : réception partielle</h3>
           <p>

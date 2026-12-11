@@ -6,13 +6,15 @@ export type ServiceSlug =
   | "eclairage-led-interieur-exterieur"
   | "courant-fort-courant-faible";
 
+export type ServiceCopy = string | readonly (string | { service: ServiceSlug; label: string })[];
+
 export type Service = {
   slug: ServiceSlug;
   anchor: string;
   alternateAnchor?: string;
   title: string;
   detailsLabel: string;
-  summary: string;
+  summary: ServiceCopy;
   image: { src: string; alt: string };
   action: { label: string; href: string };
 };
@@ -36,8 +38,11 @@ export const services: readonly Service[] = [
     anchor: "neuves",
     title: "Installations Neuves & Extensions",
     detailsLabel: "Découvrir les installations électriques neuves",
-    summary:
-      "À Brive et aux alentours, je réalise le réseau électrique de votre maison neuve ou de votre extension, du schéma au raccordement.",
+    summary: [
+      "À Brive et aux alentours, je réalise le réseau électrique de votre maison neuve ou de votre extension, du schéma au raccordement. C’est aussi le moment de prévoir le ",
+      { service: "courant-fort-courant-faible", label: "câblage des prises réseau et de l’interphone" },
+      ".",
+    ],
     image: {
       src: "/assets/Maison_neuve.jpg",
       alt: "Disjoncteurs et câbles dans un tableau électrique ouvert",
@@ -49,8 +54,11 @@ export const services: readonly Service[] = [
     anchor: "renovations",
     title: "Rénovations Complètes ou Partielles",
     detailsLabel: "Découvrir la rénovation électrique",
-    summary:
-      "À Brive et aux alentours, je remplace les circuits, prises et interrupteurs vétustes de votre logement, pièce par pièce ou en totalité.",
+    summary: [
+      "À Brive et aux alentours, je remplace les circuits, prises et interrupteurs vétustes, pièce par pièce ou dans tout le logement. Si vous repensez une pièce, nous pouvons aussi revoir son ",
+      { service: "eclairage-led-interieur-exterieur", label: "éclairage et ses commandes" },
+      ".",
+    ],
     image: {
       src: "/assets/services/renovation-electrique-equipement.webp",
       alt: "Prise double et interrupteur à côté d’un encadrement en pierre",
