@@ -1,0 +1,18 @@
+[
+  {
+    "question": "Quels sont vos délais d'intervention en cas d'urgence ?",
+    "answer": "Pour toute urgence électrique (panne de courant générale, court-circuit suspect, disjoncteur défectueux), nous intervenons dans un délai maximum de 2 heures à Brive-la-Gaillarde et ses alentours. Nos services de dépannage sont disponibles 24h/24 et 7j/7."
+  },
+  {
+    "question": "Vos devis sont-ils gratuits ?",
+    "answer": "Oui, l'ensemble de nos devis d'installation, de rénovation ou de mise aux normes sont 100% gratuits et sans engagement. Nous nous engageons à vous transmettre une estimation détaillée et transparente sous 24 heures après notre visite sur place ou l'évaluation de vos besoins."
+  },
+  {
+    "question": "Quelle est votre zone d'intervention ?",
+    "answer": "Notre atelier est basé à Brive-la-Gaillarde (19100). Nous intervenons dans un rayon de 40 km tout autour, englobant des communes telles que Malemort, Ussac, Tulle, Donzenac, Objat, Larche, Terrasson-Lavilledieu, et Nespouls."
+  },
+  {
+    "question": "Quelles garanties offrez-vous sur vos travaux ?",
+    "answer": "Toutes nos installations et rénovations électriques sont couvertes par une assurance responsabilité civile professionnelle et une garantie décennale. De plus, nos interventions respectent scrupuleusement la norme de sécurité en vigueur NF C 15-100 et nous n'utilisons que du matériel professionnel certifié."
+  }
+]

@@ -1,0 +1,147 @@
+import Image from "next/image";
+import Link from "next/link";
+
+export default function ServicesPreview() {
+  return (
+    <>
+      <section className="section" aria-labelledby="srv-h">
+        <div className="wrap">
+          <div className="section-header reveal">
+            <div>
+              <span className="eyebrow">Prestations</span>
+              <h2 className="h2" id="srv-h">
+                Nos Prestations d&apos;Électricité Générale à Brive-la-Gaillarde.
+              </h2>
+            </div>
+            <p className="lead-p">
+              Du simple dépannage de disjoncteur à la rénovation complète de votre installation, je
+              prends en charge tous vos besoins.
+            </p>
+          </div>
+          <div className="grid-3 stagger">
+            <div className="card-premium">
+              <div className="card-img-wrap">
+                <Image
+                  src="/assets/urgence_depannage.jpg"
+                  alt="Dépannage électrique d&#x27;urgence Brive"
+                  loading="lazy"
+                  width={1024}
+                  height={1024}
+                  unoptimized
+                />
+                <span className="card-num">01 / 06</span>
+                <Link
+                  href="/services#depannage"
+                  className="card-arrow"
+                  aria-label="Détail dépannage"
+                >
+                  →
+                </Link>
+              </div>
+              <div className="card-body">
+                <h3>Dépannage Urgence</h3>
+                <p>
+                  Panne de courant, court-circuit ou disjoncteur défectueux ? J&apos;interviens
+                  24h/7j pour sécuriser votre installation.
+                </p>
+                <div className="card-bullets">
+                  <span className="bullet-item">
+                    <span className="bullet-dot"></span>Recherche de panne rapide
+                  </span>
+                  <span className="bullet-item">
+                    <span className="bullet-dot"></span>Remplacement de disjoncteur
+                  </span>
+                  <span className="bullet-item">
+                    <span className="bullet-dot"></span>Sécurisation immédiate
+                  </span>
+                </div>
+              </div>
+            </div>
+            <div className="card-premium">
+              <div className="card-img-wrap">
+                <Image
+                  src="/assets/Maison_neuve2.jpg"
+                  alt="Installation neuve complète"
+                  loading="lazy"
+                  width={2674}
+                  height={4000}
+                  unoptimized
+                />
+                <span className="card-num">02 / 06</span>
+                <Link
+                  href="/services#neuves"
+                  className="card-arrow"
+                  aria-label="Détail installations neuves"
+                >
+                  →
+                </Link>
+              </div>
+              <div className="card-body">
+                <h3>Installations Neuves</h3>
+                <p>
+                  Câblage électrique complet pour vos projets de construction de maisons ou
+                  d&apos;extensions de bâtiments résidentiels et tertiaires.
+                </p>
+                <div className="card-bullets">
+                  <span className="bullet-item">
+                    <span className="bullet-dot"></span>Câblage complet
+                  </span>
+                  <span className="bullet-item">
+                    <span className="bullet-dot"></span>Consuel &amp; conformité
+                  </span>
+                  <span className="bullet-item">
+                    <span className="bullet-dot"></span>Extensions de pièces
+                  </span>
+                </div>
+              </div>
+            </div>
+            <div className="card-premium">
+              <div className="card-img-wrap">
+                <Image
+                  src="/assets/renovation_electricite.jpg"
+                  alt="Rénovation électrique"
+                  loading="lazy"
+                  width={1024}
+                  height={1024}
+                  unoptimized
+                />
+                <span className="card-num">03 / 06</span>
+                <Link
+                  href="/services#renovations"
+                  className="card-arrow"
+                  aria-label="Détail rénovation"
+                >
+                  →
+                </Link>
+              </div>
+              <div className="card-body">
+                <h3>Rénovations</h3>
+                <p>
+                  Remplacement complet ou partiel de câblages anciens, prises cassées et mise en
+                  conformité globale de l&apos;habitat.
+                </p>
+                <div className="card-bullets">
+                  <span className="bullet-item">
+                    <span className="bullet-dot"></span>Rénovation complète/partielle
+                  </span>
+                  <span className="bullet-item">
+                    <span className="bullet-dot"></span>Remplacement appareillages
+                  </span>
+                  <span className="bullet-item">
+                    <span className="bullet-dot"></span>Mise en sécurité
+                  </span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div style={{ textAlign: "center", marginTop: "3rem" }} className="reveal">
+            <Link href="/services" className="btn-outline">
+              Voir toutes nos prestations
+            </Link>
+          </div>
+        </div>
+      </section>
+      <hr className="rule" />
+    </>
+  );
+}

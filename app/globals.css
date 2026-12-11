@@ -1234,6 +1234,20 @@ select.form-control option { background: #ffffff; color: #1e293b; }
 .stagger.in > *:nth-child(6) { opacity:1;transform:none;transition-delay:.40s; }
 .stagger.in > *:nth-child(7) { opacity:1;transform:none;transition-delay:.48s; }
 
+.portfolio-grid.stagger.in > .portfolio-card-wrap[data-filter-hidden="true"] {
+  display: none;
+  opacity: 0;
+  transform: scale(0.95);
+  transition: opacity 0.28s ease, transform 0.28s ease, display 0.3s allow-discrete;
+}
+
+.portfolio-grid.stagger.in > .portfolio-card-wrap[data-filter-hidden="false"] {
+  @starting-style {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+}
+
 /* ── Interventions Map Zone Layout ──────────────────── */
 .map-visual-box {
   background: var(--surface); border: 1px solid var(--border);

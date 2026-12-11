@@ -1,0 +1,93 @@
+{
+  "filters": [
+    {
+      "value": "all",
+      "label": "Toutes les photos"
+    },
+    {
+      "value": "neuve",
+      "label": "Installations Neuves"
+    },
+    {
+      "value": "renovation",
+      "label": "Rénovations"
+    },
+    {
+      "value": "tableaux",
+      "label": "Tableaux & Sécurisation"
+    },
+    {
+      "value": "reseaux",
+      "label": "Industriel & Réseaux"
+    },
+    {
+      "value": "led",
+      "label": "Éclairage LED"
+    }
+  ],
+  "projects": [
+    {
+      "category": "tableaux",
+      "src": "/assets/Maison_neuve2.jpg",
+      "size": [2674, 4000],
+      "alt": "Tableau électrique neuf — maison neuve à Brive-la-Gaillarde",
+      "label": "Tableaux & Sécurisation",
+      "title": "Tableau complet résidentiel",
+      "city": "Brive-la-Gaillarde"
+    },
+    {
+      "category": "reseaux",
+      "src": "/assets/TGBT.jpg",
+      "size": [4000, 2252],
+      "alt": "TGBT industriel Schneider installé en Corrèze",
+      "label": "Industriel & Réseaux",
+      "title": "TGBT de puissance Schneider",
+      "city": "Zone Ouest, Brive"
+    },
+    {
+      "category": "tableaux",
+      "src": "/assets/Divisionnaire.jpg",
+      "size": [4000, 2252],
+      "alt": "Tableau divisionnaire de distribution professionnelle",
+      "label": "Tableaux & Sécurisation",
+      "title": "Tableau de distribution secondaire",
+      "city": "Malemort-sur-Corrèze"
+    },
+    {
+      "category": "neuve",
+      "src": "/assets/Maison_neuve.jpg",
+      "size": [2346, 2346],
+      "alt": "Distribution des gaines et pieuvre électrique",
+      "label": "Installations Neuves",
+      "title": "Passage des gaines sous-dalle",
+      "city": "Ussac"
+    },
+    {
+      "category": "renovation",
+      "src": "/assets/Réno.jpg",
+      "size": [2000, 1126],
+      "alt": "Rénovation tableau électrique ancien",
+      "label": "Rénovations",
+      "title": "Mise en sécurité tableau ancien",
+      "city": "Tulle"
+    },
+    {
+      "category": "renovation",
+      "src": "/assets/renovation_electricite.jpg",
+      "size": [1024, 1024],
+      "alt": "Remplacement câblage électrique vétuste",
+      "label": "Rénovations",
+      "title": "Remplacement câblage vétuste",
+      "city": "Brive-la-Gaillarde"
+    },
+    {
+      "category": "led",
+      "src": "/assets/eclairage_led.jpg",
+      "size": [1024, 1024],
+      "alt": "Installation éclairage LED intérieur",
+      "label": "Éclairage LED",
+      "title": "Éclairage LED encastré salon",
+      "city": "Malemort"
+    }
+  ]
+}
