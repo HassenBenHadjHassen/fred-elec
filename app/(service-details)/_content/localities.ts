@@ -1,0 +1,18 @@
+import type { LandingSubject } from "./types";
+
+export const localElectricians = [
+  {
+    slug: "electricien-malemort",
+    title: "Électricien à Malemort",
+    locality: { name: "Malemort", postalCode: "19360" },
+    action: { label: "Demander un devis à Malemort", href: "/contact" },
+  },
+  {
+    slug: "electricien-saint-pantaleon-de-larche",
+    title: "Électricien à Saint-Pantaléon-de-Larche",
+    locality: { name: "Saint-Pantaléon-de-Larche", postalCode: "19600" },
+    action: { label: "Chiffrer mon projet", href: "/contact" },
+  },
+] as const satisfies readonly LandingSubject[];
+
+export type LocalElectricianSlug = (typeof localElectricians)[number]["slug"];

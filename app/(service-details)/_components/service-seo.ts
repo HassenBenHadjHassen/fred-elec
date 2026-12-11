@@ -1,14 +1,13 @@
 import type { Metadata } from "next";
 import { pageMetadata, siteUrl } from "@/app/_lib/page-metadata";
 import business from "@/app/structured-data.json";
-import type { Service } from "@/app/services/_lib/catalog";
-import type { ServiceLandingContent } from "../_content/types";
+import type { LandingSubject, ServiceLandingContent } from "../_content/types";
 
-export function serviceHeroPath(service: Service) {
+export function serviceHeroPath(service: LandingSubject) {
   return `/assets/services/${service.slug}.webp`;
 }
 
-export function serviceMetadata(service: Service, content: ServiceLandingContent): Metadata {
+export function serviceMetadata(service: LandingSubject, content: ServiceLandingContent): Metadata {
   const metadata = pageMetadata({
     path: `/${service.slug}`,
     title: content.metaTitle,
@@ -27,9 +26,18 @@ export function serviceMetadata(service: Service, content: ServiceLandingContent
   };
 }
 
-export function serviceStructuredData(service: Service, content: ServiceLandingContent) {
+export function serviceStructuredData(service: LandingSubject, content: ServiceLandingContent) {
   const url = `${siteUrl}/${service.slug}`;
   const providerId = `${siteUrl}/#fred-elec`;
+  const serviceArea = service.locality
+    ? [
+        {
+          "@type": "City",
+          name: service.locality.name,
+          containedInPlace: { "@type": "AdministrativeArea", name: business.address.addressRegion },
+        },
+      ]
+    : business.areaServed;
 
   return {
     "@context": "https://schema.org",
@@ -51,10 +59,10 @@ export function serviceStructuredData(service: Service, content: ServiceLandingC
         url,
         name: content.heading,
         description: content.metaDescription,
-        serviceType: service.title,
+        serviceType: service.locality ? "Dépannage et travaux électriques" : service.title,
         image: `${siteUrl}${serviceHeroPath(service)}`,
         provider: { "@id": providerId },
-        areaServed: business.areaServed,
+        areaServed: serviceArea,
       },
       {
         "@type": "BreadcrumbList",

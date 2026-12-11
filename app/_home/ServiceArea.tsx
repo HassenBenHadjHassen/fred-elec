@@ -56,7 +56,7 @@ export default function ServiceArea() {
                 <span>Siège</span>
               </div>
             </Link>
-            <Link href="/contact" className="city-card">
+            <Link href="/electricien-malemort" className="city-card">
               <div className="city-card-header">
                 <svg
                   className="icon-pin"

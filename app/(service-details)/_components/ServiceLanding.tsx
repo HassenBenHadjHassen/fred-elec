@@ -2,14 +2,14 @@ import Image from "next/image";
 import Link from "next/link";
 import StructuredData from "@/app/_components/structured-data";
 import FaqAccordion from "@/app/contact/FaqAccordion";
-import { type Service, services } from "@/app/services/_lib/catalog";
+import { services } from "@/app/services/_lib/catalog";
 import business from "@/app/structured-data.json";
-import type { ServiceLandingContent } from "../_content/types";
+import type { LandingSubject, ServiceLandingContent } from "../_content/types";
 import ServiceIcon from "./ServiceIcon";
 import { serviceHeroPath, serviceStructuredData } from "./service-seo";
 import styles from "./service-landing.module.css";
 
-type Props = { service: Service; content: ServiceLandingContent };
+type Props = { service: LandingSubject; content: ServiceLandingContent };
 type ContactOptions = { quoteHref: string; emergency: boolean };
 const phoneHref = `tel:${business.telephone}`;
 
@@ -26,7 +26,11 @@ function ServiceHero({ service, content, emergency, quoteHref }: Props & Contact
         </nav>
         <div className={styles.heroGrid}>
           <div className={styles.heroCopy}>
-            <span className="eyebrow">Brive-la-Gaillarde et alentours</span>
+            <span className="eyebrow">
+              {service.locality
+                ? `${service.locality.name} · ${service.locality.postalCode}`
+                : "Brive-la-Gaillarde et alentours"}
+            </span>
             <h1 id="service-heading">{content.heading}</h1>
             <p>{content.intro}</p>
             <div className={styles.actions}>
@@ -99,6 +103,15 @@ function ServiceOverview({ presentation }: Pick<ServiceLandingContent, "presenta
             </li>
           ))}
         </ul>
+        {presentation.references && (
+          <ul className={styles.localReferences} aria-label="Ressources locales" role="list">
+            {presentation.references.map(({ href, name }) => (
+              <li key={href}>
+                <a href={href}>{name}</a>
+              </li>
+            ))}
+          </ul>
+        )}
       </div>
     </section>
   );
@@ -214,10 +227,12 @@ function ServiceQuestions({ faq }: Pick<ServiceLandingContent, "faq">) {
   );
 }
 
-function RelatedServices({ related }: Pick<ServiceLandingContent, "related">) {
+function RelatedServices({ related, nearby }: Pick<ServiceLandingContent, "related" | "nearby">) {
   return (
     <section className={`wrap ${styles.related}`} aria-labelledby="autres-prestations">
-      <h2 id="autres-prestations">Prestations complémentaires</h2>
+      <h2 id="autres-prestations">
+        {nearby ? "Prestations et zone d’intervention" : "Prestations complémentaires"}
+      </h2>
       <ul role="list">
         {related.map((slug) => {
           const service = services.find((item) => item.slug === slug);
@@ -232,6 +247,14 @@ function RelatedServices({ related }: Pick<ServiceLandingContent, "related">) {
             </li>
           );
         })}
+        {nearby && (
+          <li>
+            <Link href={`/${nearby.slug}`}>
+              {nearby.title}
+              <span aria-hidden="true">→</span>
+            </Link>
+          </li>
+        )}
       </ul>
     </section>
   );
@@ -282,7 +305,7 @@ export default function ServiceLanding({ service, content }: Props) {
       <ServicePricing pricing={content.pricing} quoteHref={quoteHref} />
       <ServiceProcess process={content.process} />
       <ServiceQuestions faq={content.faq} />
-      <RelatedServices related={content.related} />
+      <RelatedServices related={content.related} nearby={content.nearby} />
       <ServiceConversion conversion={content.conversion} {...{ quoteHref, emergency }} />
     </main>
   );

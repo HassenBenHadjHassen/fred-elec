@@ -1,4 +1,11 @@
-import type { ServiceSlug } from "@/app/services/_lib/catalog";
+import type { Service, ServiceSlug } from "@/app/services/_lib/catalog";
+
+type LandingLink = { slug: string; title: string };
+
+export type LandingSubject = LandingLink &
+  Pick<Service, "action"> & {
+    locality?: { name: string; postalCode: string };
+  };
 
 export type ServiceIconName =
   | "request"
@@ -29,6 +36,7 @@ export type ServiceLandingContent = {
     title: string;
     paragraphs: readonly string[];
     topics: readonly Topic[];
+    references?: readonly { name: string; href: string }[];
   };
   pricing: {
     title: string;
@@ -42,5 +50,6 @@ export type ServiceLandingContent = {
   };
   faq: Question[];
   related: readonly ServiceSlug[];
+  nearby?: LandingLink;
   conversion: Topic;
 };

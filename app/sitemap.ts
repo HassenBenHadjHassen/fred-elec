@@ -1,4 +1,5 @@
 import type { MetadataRoute } from "next";
+import { localElectricians } from "./(service-details)/_content/localities";
 import { siteUrl } from "./_lib/page-metadata";
 import { services } from "./services/_lib/catalog";
 
@@ -13,5 +14,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     })),
     { url: `${siteUrl}/cgv`, lastModified: "2026-05-29", changeFrequency: "yearly", priority: 0.3 },
     ...services.map(({ slug }) => ({ url: `${siteUrl}/${slug}` })),
+    ...localElectricians.map(({ slug }) => ({ url: `${siteUrl}/${slug}` })),
   ];
 }
