@@ -1,0 +1,78 @@
+.gridSection:global(.section) {
+  padding-top: 0;
+  overflow: visible;
+}
+
+.grid {
+  grid-auto-rows: 1fr;
+}
+
+.item,
+.card {
+  scroll-margin-top: 8rem;
+}
+
+.card:focus-visible {
+  outline: 2px solid var(--accent-blue);
+  outline-offset: 4px;
+}
+
+.cardTitle {
+  min-block-size: 2.3em;
+  margin-bottom: 0.6rem;
+  font-size: 1.2rem;
+  transition: color 0.25s ease;
+}
+
+.card:hover .cardTitle,
+.card:focus-visible .cardTitle {
+  color: var(--accent-blue);
+}
+
+.cardCta {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  margin-top: auto;
+  padding-top: 1rem;
+  border-top: 1px solid var(--border);
+  color: var(--dark);
+  font-size: 0.875rem;
+  font-weight: 700;
+}
+
+.cardCtaArrow {
+  color: var(--accent-blue);
+  font-size: 1.125rem;
+  line-height: 1;
+  transition: transform 0.25s ease;
+}
+
+.card:hover .cardCtaArrow,
+.card:focus-visible .cardCtaArrow {
+  transform: translateX(3px);
+}
+
+.detailBack {
+  margin-bottom: 2rem;
+}
+
+.detailImage {
+  position: relative;
+}
+
+.detailTitle {
+  margin-bottom: 1rem;
+  font-size: clamp(2rem, 4vw, 3rem);
+}
+
+.detailAction {
+  margin-top: 2.5rem;
+}
+
+@media (max-width: 767px) {
+  .grid:global(.grid-3) {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1.25rem;
+  }
+}
