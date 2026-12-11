@@ -136,13 +136,6 @@
   object-fit: cover;
 }
 
-.heroFigure figcaption {
-  margin-top: 0.6rem;
-  color: #475569;
-  font-size: 0.75rem;
-  text-align: right;
-}
-
 .sectionNav {
   border-bottom: 1px solid var(--border);
 }

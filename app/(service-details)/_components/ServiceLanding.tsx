@@ -63,17 +63,14 @@ function ServiceHero({ service, content, emergency, quoteHref }: Props & Contact
               ))}
             </ul>
           </div>
-          <figure className={styles.heroFigure}>
-            <div className={styles.heroImage}>
-              <Image
-                src={serviceHeroPath(service)}
-                alt={content.heroAlt}
-                fill
-                preload
-                sizes="(max-width: 580px) calc(100vw - 2.5rem), (max-width: 820px) calc(100vw - 4rem), (max-width: 1200px) 44vw, 525px"
-              />
-            </div>
-            <figcaption>Photo d’illustration</figcaption>
+          <figure className={styles.heroImage}>
+            <Image
+              src={serviceHeroPath(service)}
+              alt={content.heroAlt}
+              fill
+              preload
+              sizes="(max-width: 580px) calc(100vw - 2.5rem), (max-width: 820px) calc(100vw - 4rem), (max-width: 1200px) 44vw, 525px"
+            />
           </figure>
         </div>
       </div>
