@@ -35,6 +35,7 @@ function NavigationItem({ link, pathname, onNavigate, onKeyDown }: LinkProps & {
 function NavigationGroup({
   label,
   links,
+  overviewPath,
   expanded,
   onToggle,
   onDismiss,
@@ -43,13 +44,14 @@ function NavigationGroup({
 }: LinkProps & {
   label: string;
   links: readonly NavLink[];
+  overviewPath?: string;
   expanded: boolean;
   onToggle: () => void;
   onDismiss: () => void;
 }) {
   const panelId = useId();
   const trigger = useRef<HTMLButtonElement>(null);
-  const active = links.some(({ href }) => href === pathname);
+  const active = pathname === overviewPath || links.some(({ href }) => href === pathname);
 
   function dismissOnEscape(event: KeyboardEvent<HTMLElement>) {
     if (event.key !== "Escape" || !expanded) return;
@@ -158,6 +160,7 @@ export default function HeaderNavigation({
           key={group}
           label={group === "services" ? "Services" : "Zones"}
           links={links[group]}
+          overviewPath={group === "services" ? "/services" : undefined}
           expanded={expanded === group}
           onToggle={() => setExpanded((current) => (current === group ? null : group))}
           onDismiss={() => setExpanded(null)}

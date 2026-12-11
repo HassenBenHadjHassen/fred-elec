@@ -3,35 +3,36 @@
 import Image from "next/image";
 import { useState } from "react";
 import { filters, projects } from "./gallery-items.json";
+import styles from "./gallery.module.css";
 
 export default function ProjectGallery() {
   const [filter, setFilter] = useState("all");
+  const visibleProjects =
+    filter === "all" ? projects : projects.filter(({ category }) => category === filter);
+  const projectCount = visibleProjects.length;
 
   return (
-    <section className="section">
+    <section className={`section ${styles.gallery}`} aria-label="Galerie des réalisations">
       <div className="wrap">
-        <div className="filter-bar reveal">
+        <div className={styles.filters} role="group" aria-label="Filtrer les réalisations">
           {filters.map(({ value, label }) => (
             <button
               key={value}
               type="button"
-              data-filter={value}
               aria-pressed={filter === value}
-              className={filter === value ? "btn-filter active" : "btn-filter"}
+              className={styles.filter}
               onClick={() => setFilter(value)}
             >
               {label}
             </button>
           ))}
         </div>
-        <div className="portfolio-grid stagger">
-          {projects.map(({ src, alt, size, category, label, title, city }) => (
-            <div
-              className="portfolio-card-wrap"
-              data-category={category}
-              data-filter-hidden={filter !== "all" && filter !== category}
-              key={src}
-            >
+        <p className="sr-only" role="status">
+          {projectCount === 1 ? "1 réalisation affichée" : `${projectCount} réalisations affichées`}
+        </p>
+        <ul className="portfolio-grid" role="list" aria-label="Photos des chantiers">
+          {visibleProjects.map(({ src, alt, size, label, title, city }) => (
+            <li className={styles.project} key={src}>
               <div className="portfolio-card">
                 <Image
                   src={src}
@@ -41,20 +42,15 @@ export default function ProjectGallery() {
                   loading="lazy"
                   unoptimized
                 />
-                <div className="portfolio-overlay">
+                <div className={`portfolio-overlay ${styles.caption}`}>
                   <span className="portfolio-cat">{label}</span>
                   <h2 className="portfolio-title">{title}</h2>
-                  <span
-                    className="portfolio-cat"
-                    style={{ color: "var(--gray)", fontSize: "0.6rem", marginTop: "0.25rem" }}
-                  >
-                    {city}
-                  </span>
+                  <span className={styles.city}>{city}</span>
                 </div>
               </div>
-            </div>
+            </li>
           ))}
-        </div>
+        </ul>
       </div>
     </section>
   );

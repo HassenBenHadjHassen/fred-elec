@@ -1,0 +1,82 @@
+.intro {
+  padding-top: clamp(2.5rem, 6vw, 5rem);
+}
+
+.introContent:global(.services-header-section) {
+  margin-bottom: clamp(2rem, 4vw, 3rem);
+}
+
+.gallery:global(.section) {
+  padding-block: 0;
+}
+
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.625rem;
+  margin-bottom: 1.75rem;
+}
+
+.filter {
+  min-height: 44px;
+  padding: 0.55rem 1rem;
+  border: 1px solid #94a3b8;
+  border-radius: 999px;
+  background: var(--surface);
+  color: var(--dark);
+  font-size: 0.875rem;
+  font-weight: 600;
+  line-height: 1.35;
+  cursor: pointer;
+}
+
+.filter:hover {
+  border-color: var(--accent-blue);
+  background: #e0f2fe;
+}
+
+.filter[aria-pressed="true"] {
+  border-color: var(--dark);
+  background: var(--dark);
+  color: #fff;
+}
+
+.filter:focus-visible {
+  outline: 2px solid #0369a1;
+  outline-offset: 3px;
+}
+
+.project {
+  min-width: 0;
+}
+
+.project :global(.portfolio-card) {
+  cursor: default;
+}
+
+.project :global(.portfolio-card) .caption {
+  inset: auto 0 0;
+  padding: 2.5rem 1.25rem 1.25rem;
+  background: linear-gradient(to bottom, transparent, rgba(15, 23, 42, 0.94) 2.25rem);
+  opacity: 1;
+}
+
+.caption :global(.portfolio-cat) {
+  color: #ffc93c;
+  opacity: 1;
+}
+
+.city {
+  margin-top: 0.25rem;
+  color: #e2e8f0;
+  font-family: var(--mono);
+  font-size: 0.75rem;
+}
+
+@media (max-width: 360px) {
+  .filter {
+    padding-inline: 0.625rem;
+    font-size: 0.8125rem;
+  }
+}

@@ -2,24 +2,25 @@ import Link from "next/link";
 import StructuredData from "@/app/_components/structured-data";
 import structuredData from "./structured-data.json";
 import ProjectGallery from "./ProjectGallery";
+import styles from "./gallery.module.css";
 
 export { metadata } from "./metadata";
 
 export default function ProjectsPage() {
   return (
-    <>
+    <main>
       <StructuredData data={structuredData} />
       <ProjectsHeader />
       <ProjectGallery />
       <ProjectsEmergency />
-    </>
+    </main>
   );
 }
 
 function ProjectsHeader() {
   return (
-    <section className="section-inner" style={{ paddingBottom: "0" }}>
-      <div className="wrap services-header-section reveal">
+    <section className={styles.intro}>
+      <div className={`wrap services-header-section ${styles.introContent}`}>
         <span className="eyebrow">Réalisations</span>
         <h1 className="h2">
           Nos Réalisations &amp; Chantiers Électriques à Brive-la-Gaillarde et en Corrèze.

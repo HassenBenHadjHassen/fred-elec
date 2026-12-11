@@ -38,10 +38,7 @@ export const viewport: Viewport = {
 };
 
 const headerLinks = {
-  services: [
-    { href: "/services", label: "Tous les services" },
-    ...services.map(({ slug, title }) => ({ href: `/${slug}`, label: title })),
-  ],
+  services: services.map(({ slug, title }) => ({ href: `/${slug}`, label: title })),
   zones: localElectricians.map(({ slug, locality }) => ({
     href: `/${slug}`,
     label: locality.name,
