@@ -11,8 +11,7 @@ export const localContent: Record<LocalElectricianSlug, ServiceLandingContent> =
       "Fred’ ELEC intervient depuis Brive à Malemort-sur-Corrèze et Venarsal pour vos pannes, tableaux, rénovations et aménagements de locaux. Demandez un devis.",
     intro:
       "Un disjoncteur retombe dans votre logement ou votre commerce a besoin de prises et de circuits supplémentaires ? Depuis Brive, j’interviens à Malemort-sur-Corrèze et à Venarsal pour rechercher une panne, sécuriser un tableau ou adapter votre installation.",
-    heroAlt:
-      "Électricienne fixant une gaine près d’un tableau pendant le réaménagement d’un commerce",
+    heroAlt: "Tableau électrique et prises murales dans un local commercial",
     benefits: [
       "Déplacement à Malemort-sur-Corrèze et à Venarsal",
       "Dépannage 24h/7j",
@@ -50,6 +49,20 @@ export const localContent: Record<LocalElectricianSlug, ServiceLandingContent> =
           name: "Avenue Marie et Pierre Curie · Action Cœur de Ville",
           href: "https://www.brive.fr/wp-content/uploads/2024/08/delpj10948.pdf#page=25",
         },
+      ],
+    },
+    coverage: {
+      title: "Nos zones d’intervention à Malemort",
+      introduction:
+        "De Malemort-sur-Corrèze à Venarsal, j’interviens dans les logements et les commerces pour dépanner une installation, reprendre un tableau ou ajouter des prises. Si une coupure doit être planifiée dans votre commerce, indiquez vos horaires dès la demande de devis.",
+      // PLU de Malemort-sur-Corrèze, rapport de présentation (bourg élargi) et règlement graphique, planche 1.
+      areas: [
+        "Le bourg de Malemort-sur-Corrèze",
+        "Palisse",
+        "Sérignac",
+        "Puymaret",
+        "Font-Croze",
+        "Saint-Xantin",
       ],
     },
     pricing: {
@@ -165,8 +178,7 @@ export const localContent: Record<LocalElectricianSlug, ServiceLandingContent> =
       "Fred’ ELEC intervient à Saint-Pantaléon-de-Larche pour dépanner votre installation, alimenter un garage ou une extension et poser un éclairage extérieur.",
     intro:
       "Vous aménagez un garage à Bernou, ajoutez un éclairage extérieur au Roc ou constatez une panne dans le bourg ? Basé à Brive, j’interviens à Saint-Pantaléon-de-Larche pour contrôler vos circuits et préparer les liaisons adaptées à votre projet.",
-    heroAlt:
-      "Électricien contrôlant un tableau divisionnaire à l’entrée d’un garage séparé du logement",
+    heroAlt: "Tableau divisionnaire et prise étanche à l’entrée d’un garage",
     benefits: [
       "Maisons, extensions et dépendances",
       "Étude de l’alimentation et du parcours des câbles",
@@ -205,6 +217,13 @@ export const localContent: Record<LocalElectricianSlug, ServiceLandingContent> =
           href: "https://www.correze.gouv.fr/Action-de-l-Etat/Securite-et-protection-des-populations/Securite-Civile/Risques-naturels-et-technologiques/Risque-Inondation/PPRI-approuves/Plan-de-prevention-du-risque-inondation-Vezere",
         },
       ],
+    },
+    coverage: {
+      title: "Nos zones d’intervention à Saint-Pantaléon-de-Larche",
+      introduction:
+        "Je me déplace à Saint-Pantaléon-de-Larche, du bourg aux hameaux de la commune, pour vos dépannages et travaux électriques. Pour alimenter un garage ou éclairer une allée, précisez le hameau ou le secteur ainsi que la distance approximative depuis le tableau.",
+      // PLU de Saint-Pantaléon-de-Larche, rapport de présentation, p. 134.
+      areas: ["Le bourg", "Bernou", "Le Roc", "Laumeuil", "Audeguil", "Cramier"],
     },
     pricing: {
       title: "Budget indicatif à Saint-Pantaléon-de-Larche",

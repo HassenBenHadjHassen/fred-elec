@@ -11,6 +11,7 @@ export type Service = {
   anchor: string;
   alternateAnchor?: string;
   title: string;
+  detailsLabel: string;
   summary: string;
   image: { src: string; alt: string };
   action: { label: string; href: string };
@@ -21,6 +22,7 @@ export const services: readonly Service[] = [
     slug: "depannage-electrique-urgence",
     anchor: "depannage",
     title: "Dépannage Électrique d’Urgence",
+    detailsLabel: "Découvrir le dépannage électrique d’urgence",
     summary:
       "Panne de courant, court-circuit ou disjoncteur qui saute ? J’interviens 24h/7j à Brive-la-Gaillarde et aux alentours.",
     image: {
@@ -33,6 +35,7 @@ export const services: readonly Service[] = [
     slug: "installations-electriques-neuves-extensions",
     anchor: "neuves",
     title: "Installations Neuves & Extensions",
+    detailsLabel: "Découvrir les installations électriques neuves",
     summary:
       "À Brive et aux alentours, je réalise le réseau électrique de votre maison neuve ou de votre extension, du schéma au raccordement.",
     image: { src: "/assets/Maison_neuve.jpg", alt: "Installation électrique neuve" },
@@ -42,6 +45,7 @@ export const services: readonly Service[] = [
     slug: "renovation-electrique",
     anchor: "renovations",
     title: "Rénovations Complètes ou Partielles",
+    detailsLabel: "Découvrir la rénovation électrique",
     summary:
       "À Brive et aux alentours, je remplace les circuits, prises et interrupteurs vétustes de votre logement, pièce par pièce ou en totalité.",
     image: { src: "/assets/renovation_electricite.jpg", alt: "Rénovation électrique Brive" },
@@ -51,6 +55,7 @@ export const services: readonly Service[] = [
     slug: "mise-en-conformite-electrique",
     anchor: "mise-en-conformite",
     title: "Mise en Conformité & Sécurisation",
+    detailsLabel: "Découvrir la mise aux normes électriques",
     summary:
       "À Brive et aux alentours, je vérifie votre mise à la terre et sécurise votre tableau électrique selon la norme NF C 15-100.",
     image: { src: "/assets/Maison_neuve2.jpg", alt: "Remplacement tableau électrique" },
@@ -60,6 +65,7 @@ export const services: readonly Service[] = [
     slug: "eclairage-led-interieur-exterieur",
     anchor: "eclairage",
     title: "Éclairage LED Intérieur & Extérieur",
+    detailsLabel: "En savoir plus sur l’éclairage LED",
     summary:
       "Spots encastrés, rubans LED et projecteurs à détection pour vos pièces, bureaux, terrasses et jardins à Brive et aux alentours.",
     image: { src: "/assets/eclairage_led.jpg", alt: "Éclairage LED salon intérieur moderne" },
@@ -70,6 +76,7 @@ export const services: readonly Service[] = [
     anchor: "reseaux",
     alternateAnchor: "domotique",
     title: "Courant Fort & Courant Faible",
+    detailsLabel: "Découvrir les réseaux de courant fort et faible",
     summary:
       "À Brive et aux alentours, j’installe les circuits de puissance, les prises RJ45 et le câblage d’alarme ou d’interphonie.",
     image: { src: "/assets/TGBT.jpg", alt: "Tableau de communication réseau" },

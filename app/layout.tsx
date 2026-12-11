@@ -1,7 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import type { ReactNode } from "react";
 import { localElectricians } from "./(service-details)/_content/localities";
-import { FloatingCall } from "./_components/FloatingCall";
+import FloatingContact from "./_components/FloatingContact";
 import ScrollReveal from "./_components/ScrollReveal";
 import { SiteFooter } from "./_components/SiteFooter";
 import SiteHeader from "./_components/SiteHeader";
@@ -61,9 +61,9 @@ export default function RootLayout({ children }: { children: ReactNode }) {
       <body className="antialiased">
         <TopBar />
         <SiteHeader links={headerLinks} />
+        <FloatingContact />
         {children}
         <SiteFooter />
-        <FloatingCall />
         <ScrollReveal />
       </body>
     </html>

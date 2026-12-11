@@ -4,7 +4,7 @@ import business from "@/app/structured-data.json";
 import type { LandingSubject, ServiceLandingContent } from "../_content/types";
 
 export function serviceHeroPath(service: LandingSubject) {
-  return `/assets/services/${service.slug}.webp`;
+  return service.heroImage ?? `/assets/services/${service.slug}.webp`;
 }
 
 export function serviceMetadata(service: LandingSubject, content: ServiceLandingContent): Metadata {

@@ -4,6 +4,7 @@ type LandingLink = { slug: string; title: string };
 
 export type LandingSubject = LandingLink &
   Pick<Service, "action"> & {
+    heroImage?: string;
     locality?: { name: string; postalCode: string };
   };
 
@@ -37,6 +38,11 @@ export type ServiceLandingContent = {
     paragraphs: readonly string[];
     topics: readonly Topic[];
     references?: readonly { name: string; href: string }[];
+  };
+  coverage?: {
+    title: string;
+    introduction: string;
+    areas: readonly string[];
   };
   pricing: {
     title: string;

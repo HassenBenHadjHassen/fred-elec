@@ -12,11 +12,6 @@
   scroll-margin-top: 8rem;
 }
 
-.card:focus-visible {
-  outline: 2px solid var(--accent-blue);
-  outline-offset: 4px;
-}
-
 .cardTitle {
   min-block-size: 2.3em;
   margin-bottom: 0.6rem;
@@ -25,7 +20,7 @@
 }
 
 .card:hover .cardTitle,
-.card:focus-visible .cardTitle {
+.card:focus-within .cardTitle {
   color: var(--accent-blue);
 }
 
@@ -49,7 +44,7 @@
 }
 
 .card:hover .cardCtaArrow,
-.card:focus-visible .cardCtaArrow {
+.card:focus-within .cardCtaArrow {
   transform: translateX(3px);
 }
 

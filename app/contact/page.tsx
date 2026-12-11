@@ -148,7 +148,7 @@ function ContactDetails({ initialSubject }: { initialSubject: string }) {
               </div>
             </div>
           </div>
-          <div className="contact-form-wrap reveal">
+          <div className="contact-form-wrap reveal" id="devis" tabIndex={-1}>
             <div className="contact-card-form">
               <ContactForm key={initialSubject} initialSubject={initialSubject} />
             </div>

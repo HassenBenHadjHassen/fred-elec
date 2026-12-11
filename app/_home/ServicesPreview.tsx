@@ -30,16 +30,14 @@ export default function ServicesPreview() {
                   unoptimized
                 />
                 <span className="card-num">01 / 06</span>
-                <Link
-                  href="/services#depannage"
-                  className="card-arrow"
-                  aria-label="Détail dépannage"
-                >
-                  →
-                </Link>
+                <span className="card-arrow" aria-hidden="true">→</span>
               </div>
               <div className="card-body">
-                <h3>Dépannage Urgence</h3>
+                <h3>
+                  <Link href="/depannage-electrique-urgence" className="card-link">
+                    Dépannage électrique d’urgence
+                  </Link>
+                </h3>
                 <p>
                   Panne de courant, court-circuit ou disjoncteur défectueux ? J&apos;interviens
                   24h/7j pour sécuriser votre installation.
@@ -68,16 +66,14 @@ export default function ServicesPreview() {
                   unoptimized
                 />
                 <span className="card-num">02 / 06</span>
-                <Link
-                  href="/services#neuves"
-                  className="card-arrow"
-                  aria-label="Détail installations neuves"
-                >
-                  →
-                </Link>
+                <span className="card-arrow" aria-hidden="true">→</span>
               </div>
               <div className="card-body">
-                <h3>Installations Neuves</h3>
+                <h3>
+                  <Link href="/installations-electriques-neuves-extensions" className="card-link">
+                    Installations électriques neuves
+                  </Link>
+                </h3>
                 <p>
                   Câblage électrique complet pour vos projets de construction de maisons ou
                   d&apos;extensions de bâtiments résidentiels et tertiaires.
@@ -106,16 +102,14 @@ export default function ServicesPreview() {
                   unoptimized
                 />
                 <span className="card-num">03 / 06</span>
-                <Link
-                  href="/services#renovations"
-                  className="card-arrow"
-                  aria-label="Détail rénovation"
-                >
-                  →
-                </Link>
+                <span className="card-arrow" aria-hidden="true">→</span>
               </div>
               <div className="card-body">
-                <h3>Rénovations</h3>
+                <h3>
+                  <Link href="/renovation-electrique" className="card-link">
+                    Rénovation électrique
+                  </Link>
+                </h3>
                 <p>
                   Remplacement complet ou partiel de câblages anciens, prises cassées et mise en
                   conformité globale de l&apos;habitat.

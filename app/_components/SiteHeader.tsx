@@ -4,7 +4,12 @@ import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState, useSyncExternalStore } from "react";
+import business from "@/app/structured-data.json";
 import HeaderNavigation, { type HeaderLinks } from "./HeaderNavigation";
+import PhoneIcon from "./PhoneIcon";
+
+const phoneHref = `tel:${business.telephone}`;
+const phoneLabel = "06 85 27 75 80";
 
 function subscribeToScroll(update: () => void) {
   window.addEventListener("scroll", update, { passive: true });
@@ -98,6 +103,10 @@ export default function SiteHeader({ links }: { links: HeaderLinks }) {
             <Link href="/contact" className="btn-nav-cta">
               Devis Gratuit
             </Link>
+            <a href={phoneHref} className="contact-pill nav-phone" aria-label={`Appeler le ${phoneLabel}`}>
+              <PhoneIcon />
+              {phoneLabel}
+            </a>
             <button
               className="nav-ham"
               aria-label="Ouvrir le menu"
@@ -161,26 +170,13 @@ export default function SiteHeader({ links }: { links: HeaderLinks }) {
           </nav>
           <div className="drawer-footer">
             <a
-              href="tel:0685277580"
-              className="btn-drawer-phone"
+              href={phoneHref}
+              className="contact-pill btn-drawer-phone"
               onClick={closeDrawer}
               ref={drawerPhone}
             >
-              <svg
-                width="18"
-                height="18"
-                fill="none"
-                viewBox="0 0 24 24"
-                stroke="currentColor"
-                strokeWidth="2"
-              >
-                <path
-                  strokeLinecap="round"
-                  strokeLinejoin="round"
-                  d="M3 5a2 2 0 012-2h3.28a1 1 0 01.94.725l.548 2.2a1 1 0 01-.321.988l-1.305.98a10.582 10.582 0 004.872 4.872l.98-1.305a1 1 0 01.988-.321l2.2.548a1 1 0 01.725.94V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"
-                />
-              </svg>{" "}
-              06 85 27 75 80
+              <PhoneIcon />
+              {phoneLabel}
             </a>
             <p className="drawer-meta">Brive-la-Gaillarde et 40 km alentour</p>
           </div>

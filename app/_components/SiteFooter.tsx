@@ -34,19 +34,19 @@ export function SiteFooter() {
             <h3>Nos Prestations</h3>
             <ul>
               <li>
-                <Link href="/services#depannage">Dépannage d&apos;urgence</Link>
+                <Link href="/depannage-electrique-urgence">Dépannage électrique d’urgence</Link>
               </li>
               <li>
-                <Link href="/services#neuves">Installations neuves</Link>
+                <Link href="/installations-electriques-neuves-extensions">Installations électriques neuves</Link>
               </li>
               <li>
-                <Link href="/services#renovations">Rénovations complètes</Link>
+                <Link href="/renovation-electrique">Rénovation électrique</Link>
               </li>
               <li>
-                <Link href="/services#mise-en-conformite">Mise aux normes</Link>
+                <Link href="/mise-en-conformite-electrique">Mise aux normes électriques</Link>
               </li>
               <li>
-                <Link href="/services#domotique">Électricité connectée</Link>
+                <Link href="/courant-fort-courant-faible">Courant fort et courant faible</Link>
               </li>
             </ul>
           </div>

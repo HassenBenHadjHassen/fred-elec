@@ -117,6 +117,24 @@ function ServiceOverview({ presentation }: Pick<ServiceLandingContent, "presenta
   );
 }
 
+function LocalCoverage({ coverage }: { coverage: NonNullable<ServiceLandingContent["coverage"]> }) {
+  return (
+    <section className={styles.section} aria-labelledby="zones-intervention">
+      <div className="wrap">
+        <div className={styles.sectionHeading}>
+          <h2 className="h2" id="zones-intervention">{coverage.title}</h2>
+          <p>{coverage.introduction}</p>
+        </div>
+        <ul className={styles.coverageGrid} role="list">
+          {coverage.areas.map((area) => (
+            <li key={area} className={styles.topic}>{area}</li>
+          ))}
+        </ul>
+      </div>
+    </section>
+  );
+}
+
 function ServicePricing({
   pricing,
   quoteHref,
@@ -299,12 +317,14 @@ export default function ServiceLanding({ service, content }: Props) {
           <a href="#tarifs">Tarifs</a>
           <a href="#deroulement">Déroulement</a>
           <a href="#questions">Questions fréquentes</a>
+          {content.coverage && <a href="#zones-intervention">Zones d’intervention</a>}
         </div>
       </nav>
       <ServiceOverview presentation={content.presentation} />
       <ServicePricing pricing={content.pricing} quoteHref={quoteHref} />
       <ServiceProcess process={content.process} />
       <ServiceQuestions faq={content.faq} />
+      {content.coverage && <LocalCoverage coverage={content.coverage} />}
       <RelatedServices related={content.related} nearby={content.nearby} />
       <ServiceConversion conversion={content.conversion} {...{ quoteHref, emergency }} />
     </main>

@@ -220,6 +220,18 @@
   line-height: 1.66;
 }
 
+.coverageGrid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(0.75rem, 2vw, 1.25rem);
+}
+
+.coverageGrid .topic {
+  padding: 1rem 1.25rem;
+  font-weight: 700;
+  color: var(--dark);
+}
+
 .localReferences {
   display: flex;
   flex-wrap: wrap;
@@ -526,8 +538,18 @@
     grid-template-columns: minmax(0, 1fr);
   }
 
+  .coverageGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
   .finalActions {
     grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 480px) {
+  .coverageGrid {
+    grid-template-columns: minmax(0, 1fr);
   }
 }
 
