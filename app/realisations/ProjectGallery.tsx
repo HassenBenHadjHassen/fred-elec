@@ -2,6 +2,7 @@
 
 import Image from "next/image";
 import { useState } from "react";
+import { portfolioImageSizes } from "../_lib/page-images";
 import { filters, projects } from "./gallery-items.json";
 import styles from "./gallery.module.css";
 
@@ -31,7 +32,7 @@ export default function ProjectGallery() {
           {projectCount === 1 ? "1 réalisation affichée" : `${projectCount} réalisations affichées`}
         </p>
         <ul className="portfolio-grid" role="list" aria-label="Photos des chantiers">
-          {visibleProjects.map(({ src, alt, size, label, title, city }) => (
+          {visibleProjects.map(({ src, alt, size, label, title, city }, index) => (
             <li className={styles.project} key={src}>
               <div className="portfolio-card">
                 <Image
@@ -39,8 +40,9 @@ export default function ProjectGallery() {
                   alt={alt}
                   width={size[0]}
                   height={size[1]}
-                  loading="lazy"
-                  unoptimized
+                  sizes={portfolioImageSizes}
+                  loading={index === 0 ? "eager" : undefined}
+                  fetchPriority={index === 0 ? "high" : undefined}
                 />
                 <div className={`portfolio-overlay ${styles.caption}`}>
                   <span className="portfolio-cat">{label}</span>

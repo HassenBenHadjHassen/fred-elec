@@ -11,7 +11,7 @@ export default function EmergencyCallout() {
         loading="lazy"
         width={1024}
         height={1024}
-        unoptimized
+        sizes="100vw"
       />
       <div className="urg-overlay"></div>
       <div className="wrap urg-content reveal">

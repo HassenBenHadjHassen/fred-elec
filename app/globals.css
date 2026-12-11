@@ -17,9 +17,9 @@
   --border:      rgba(0,0,0,0.08);
   --border-glow: rgba(0, 144, 224, 0.28);
   
-  --display:     'Outfit', sans-serif;
-  --body:        'Plus Jakarta Sans', sans-serif;
-  --mono:        'DM Mono', monospace;
+  --display:     var(--font-outfit), sans-serif;
+  --body:        var(--font-jakarta), sans-serif;
+  --mono:        var(--font-dm-mono), monospace;
 
   --r: 6px;
   --r-lg: 12px;

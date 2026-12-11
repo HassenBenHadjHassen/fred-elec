@@ -10,28 +10,29 @@ export default function Hero() {
         className="hero-bg-img"
         width={2346}
         height={2346}
-        preload
-        unoptimized
+        sizes="(max-width: 580px) 680px, 100vw"
+        loading="eager"
+        fetchPriority="high"
       />
       <div className="hero-overlay-v"></div>
       <div className="hero-overlay-h"></div>
       <div className="wrap hero-content">
-        <span className="eyebrow hero-eyebrow reveal">
+        <span className="eyebrow hero-eyebrow">
           Dépannage urgent 24/7 · Artisan Électricien Brive &amp; Alentours
         </span>
-        <h1 className="hero-h1 reveal">
+        <h1 className="hero-h1">
           Fred&apos; ELEC
           <br />{" "}
           <span className="hero-italic">
             Électricien Brive-la-Gaillarde Toujours là quand ça disjoncte.
           </span>
         </h1>
-        <p className="hero-sub reveal">
+        <p className="hero-sub">
           Besoin d&apos;un dépannage ou d&apos;un projet électrique ?{" "}
           <em>Intervention rapide 24h/7j</em> — Installations neuves, rénovations complètes et mise
           aux normes à Brive et dans un rayon de 40 km.
         </p>
-        <div className="hero-actions stagger">
+        <div className="hero-actions">
           <a href="tel:0685277580" className="btn-primary-light">
             <svg
               width="16"
@@ -53,7 +54,7 @@ export default function Hero() {
             Nos prestations
           </Link>
         </div>
-        <div className="hero-credentials reveal">
+        <div className="hero-credentials">
           <span>Dépannage Urgence 24h/7j</span>
           <span className="cred-sep"></span>
           <span>Rénovation Complète</span>

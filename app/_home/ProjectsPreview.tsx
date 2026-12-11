@@ -1,5 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
+import { portfolioImageSizes } from "../_lib/page-images";
 
 export default function ProjectsPreview() {
   return (
@@ -27,7 +28,7 @@ export default function ProjectsPreview() {
                 loading="lazy"
                 width={1126}
                 height={2000}
-                unoptimized
+                sizes={portfolioImageSizes}
               />
               <div className="portfolio-overlay">
                 <span className="portfolio-cat">Dépannage</span>
@@ -41,7 +42,7 @@ export default function ProjectsPreview() {
                 loading="lazy"
                 width={2346}
                 height={2346}
-                unoptimized
+                sizes={portfolioImageSizes}
               />
               <div className="portfolio-overlay">
                 <span className="portfolio-cat">Neuf</span>
@@ -55,7 +56,7 @@ export default function ProjectsPreview() {
                 loading="lazy"
                 width={1024}
                 height={1024}
-                unoptimized
+                sizes={portfolioImageSizes}
               />
               <div className="portfolio-overlay">
                 <span className="portfolio-cat">Rénovation</span>

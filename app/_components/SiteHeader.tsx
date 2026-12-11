@@ -88,10 +88,10 @@ export default function SiteHeader({ links }: { links: HeaderLinks }) {
             aria-label={pathname === "/contact" ? "Fred ELEC — Accueil" : "Fred' ELEC — Accueil"}
           >
             <Image
-              src="/assets/logo.png"
+              src="/assets/logo-header.webp"
               alt=""
               width="90"
-              height="34"
+              height="90"
               loading="eager"
               unoptimized
             />

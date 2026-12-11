@@ -26,7 +26,7 @@ export default function ServicesPage() {
 function ServicesHeader() {
   return (
     <section className="section-inner" style={{ paddingBottom: "0" }}>
-      <div className="wrap services-header-section reveal">
+      <div className="wrap services-header-section">
         <span className="eyebrow">Mes prestations</span>{" "}
         <h1 className="h2">
           Nos Services d&apos;Électricité <br />

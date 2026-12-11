@@ -15,8 +15,7 @@ export default function About() {
                   alt="Électricien travaillant sur le câblage d’un tableau ouvert"
                   width={1024}
                   height={1024}
-                  loading="eager"
-                  unoptimized
+                  sizes="(max-width: 580px) calc(100vw - 5rem), (max-width: 1024px) calc(100vw - 6rem), 480px"
                 />
               </div>
               <div className="about-badge-card">

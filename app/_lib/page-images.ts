@@ -1,5 +1,8 @@
 export const businessLogo = { url: "/assets/logo.png", alt: "Fred’ ELEC" };
 
+export const portfolioImageSizes =
+  "(max-width: 580px) calc(100vw - 5rem), (max-width: 1024px) calc(50vw - 3.5rem), (max-width: 1200px) calc(33vw - 3rem), 363px";
+
 export const pageImages = {
   home: {
     url: "/assets/Maison_neuve.jpg",

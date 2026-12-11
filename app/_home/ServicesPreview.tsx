@@ -1,6 +1,9 @@
 import Image from "next/image";
 import Link from "next/link";
 
+const imageSizes =
+  "(max-width: 580px) calc(100vw - 5rem), (max-width: 1024px) calc(50vw - 4rem), (max-width: 1200px) calc(33vw - 3.5rem), 356px";
+
 export default function ServicesPreview() {
   return (
     <>
@@ -27,7 +30,7 @@ export default function ServicesPreview() {
                   loading="lazy"
                   width={1024}
                   height={1024}
-                  unoptimized
+                  sizes={imageSizes}
                 />
                 <span className="card-num">01 / 06</span>
                 <span className="card-arrow" aria-hidden="true">→</span>
@@ -63,7 +66,7 @@ export default function ServicesPreview() {
                   loading="lazy"
                   width={2674}
                   height={4000}
-                  unoptimized
+                  sizes={imageSizes}
                 />
                 <span className="card-num">02 / 06</span>
                 <span className="card-arrow" aria-hidden="true">→</span>
@@ -99,7 +102,7 @@ export default function ServicesPreview() {
                   loading="lazy"
                   width={1024}
                   height={1024}
-                  unoptimized
+                  sizes={imageSizes}
                 />
                 <span className="card-num">03 / 06</span>
                 <span className="card-arrow" aria-hidden="true">→</span>

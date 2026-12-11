@@ -1,4 +1,5 @@
 import type { Metadata, Viewport } from "next";
+import { DM_Mono, Outfit, Plus_Jakarta_Sans } from "next/font/google";
 import type { ReactNode } from "react";
 import { localElectricians } from "./(service-details)/_content/localities";
 import FloatingContact from "./_components/FloatingContact";
@@ -9,6 +10,19 @@ import { TopBar } from "./_components/TopBar";
 import { siteUrl } from "./_lib/page-metadata";
 import { services } from "./services/_lib/catalog";
 import "./globals.css";
+
+const outfit = Outfit({ subsets: ["latin"], variable: "--font-outfit" });
+const jakarta = Plus_Jakarta_Sans({
+  subsets: ["latin"],
+  style: ["normal", "italic"],
+  variable: "--font-jakarta",
+});
+const dmMono = DM_Mono({
+  subsets: ["latin"],
+  weight: ["400", "500"],
+  variable: "--font-dm-mono",
+  preload: false,
+});
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
@@ -47,17 +61,7 @@ const headerLinks = {
 
 export default function RootLayout({ children }: { children: ReactNode }) {
   return (
-    <html lang="fr">
-      <head>
-        <link rel="preconnect" href="https://fonts.googleapis.com" />
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
-        {/* eslint-disable-next-line @next/next/no-page-custom-font -- The root App Router layout shares this stylesheet across routes. */}
-        <link
-          href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=DM+Mono:wght@400;500&display=swap"
-          rel="stylesheet"
-          precedence="fonts"
-        />
-      </head>
+    <html lang="fr" className={`${outfit.variable} ${jakarta.variable} ${dmMono.variable}`}>
       <body className="antialiased">
         <TopBar />
         <SiteHeader links={headerLinks} />
