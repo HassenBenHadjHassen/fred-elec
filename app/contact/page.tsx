@@ -20,25 +20,25 @@ export default async function ContactPage({ searchParams }: PageProps<"/contact"
   const initialSubject = subjectOptions.get(firstSubject ?? "") ?? "";
 
   return (
-    <>
+    <main>
       <StructuredData data={structuredData} />
       <ContactHeader />
       <ContactDetails initialSubject={initialSubject} />
       <ContactFaq />
-    </>
+    </main>
   );
 }
 
 function ContactHeader() {
   return (
-    <section className="section-inner" style={{ paddingBottom: "0" }}>
-      <div className="wrap services-header-section reveal">
+    <section className="contact-header">
+      <div className="wrap services-header-section">
         <span className="eyebrow">Contact &amp; Devis</span>
         <h1 className="h2">
           Une question ?<br />
           Un projet électrique ?
         </h1>
-        <p className="lead-p" style={{ margin: "0 auto" }}>
+        <p className="lead-p">
           N&apos;hésitez pas à nous contacter par téléphone pour un dépannage ou à nous envoyer
           votre demande de devis via le formulaire ci-dessous.
         </p>
@@ -49,11 +49,11 @@ function ContactHeader() {
 
 function ContactDetails({ initialSubject }: { initialSubject: string }) {
   return (
-    <section className="section" style={{ paddingTop: "5rem" }}>
+    <section className="section contact-section" aria-labelledby="contact-details-h">
       <div className="wrap">
         <div className="contact-grid">
-          <div className="contact-details reveal">
-            <h2 className="h2" style={{ fontSize: "2rem", marginBottom: "1.5rem" }}>
+          <div className="contact-details">
+            <h2 className="h2" id="contact-details-h">
               Coordonnées &amp;
               <br />
               <span className="text-blue italic font-normal">Zone d&apos;intervention</span>.
@@ -62,7 +62,7 @@ function ContactDetails({ initialSubject }: { initialSubject: string }) {
               Basé à Brive-la-Gaillarde, j&apos;interviens rapidement sur site pour tous vos
               chantiers résidentiels, tertiaires et industriels.
             </p>
-            <div className="contact-info-list" style={{ marginBottom: "3.5rem" }}>
+            <div className="contact-info-list">
               <div className="contact-item-box">
                 <div className="contact-icon-wrap">
                   <svg fill="none" viewBox="0 0 24 24" stroke="currentColor">
@@ -136,19 +136,17 @@ function ContactDetails({ initialSubject }: { initialSubject: string }) {
               </div>
             </div>
             <div className="map-visual-box">
-              <div className="map-placeholder">
-                <div className="map-radar">
-                  <div className="map-radar-circle"></div>
-                  <div className="map-radar-circle"></div>
-                  <div className="map-radar-circle"></div>
-                  <div className="map-pin"></div>
-                </div>
-                <div className="map-meta-title">Zone d&apos;intervention</div>
-                <div className="map-meta-subtitle">Brive-la-Gaillarde et 40 km alentours</div>
+              <div className="map-radar" aria-hidden="true">
+                <div className="map-radar-circle"></div>
+                <div className="map-radar-circle"></div>
+                <div className="map-radar-circle"></div>
+                <div className="map-pin"></div>
               </div>
+              <h3 className="map-meta-title">Zone d&apos;intervention</h3>
+              <p className="map-meta-subtitle">Dans un rayon de 40 km autour de Brive-la-Gaillarde</p>
             </div>
           </div>
-          <div className="contact-form-wrap reveal" id="devis" tabIndex={-1}>
+          <div className="contact-form-wrap" id="devis" tabIndex={-1}>
             <div className="contact-card-form">
               <ContactForm key={initialSubject} initialSubject={initialSubject} />
             </div>
@@ -161,26 +159,21 @@ function ContactDetails({ initialSubject }: { initialSubject: string }) {
 
 function ContactFaq() {
   return (
-    <section
-      className="section"
-      id="faq"
-      aria-labelledby="faq-h"
-      style={{ borderTop: "1px solid var(--border)", background: "#050912" }}
-    >
+    <section className="section contact-faq" id="faq" aria-labelledby="faq-h">
       <div className="wrap">
-        <div className="services-header-section reveal">
+        <div className="services-header-section">
           <span className="eyebrow">Foire Aux Questions</span>
           <h2 className="h2" id="faq-h">
             Des réponses à vos
             <br />
             <span className="text-blue italic font-normal">questions</span>.
           </h2>
-          <p className="lead-p" style={{ margin: "0 auto" }}>
+          <p className="lead-p">
             Retrouvez les réponses aux questions les plus fréquentes concernant nos interventions
             électriques.
           </p>
         </div>
-        <div className="faq-wrap stagger">
+        <div className="faq-wrap">
           <FaqAccordion items={faqItems} />
         </div>
       </div>
