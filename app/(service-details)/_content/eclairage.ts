@@ -7,7 +7,7 @@ export const eclairage: ServiceLandingContent = {
     "Spots LED, éclairage de cuisine, terrasse ou projecteurs à détection près de Brive. Fred’ ELEC étudie l’implantation, la commande et le devis de pose.",
   intro:
     "Je conçois et installe l’éclairage LED en fonction de l’usage de chaque zone. Une table à éclairer, un plan de travail et une allée ont besoin de points lumineux, de commandes et de protections différents.",
-  heroAlt: "Électricien installant un spot LED encastré dans le plafond d’un séjour",
+  heroAlt: "Spots LED et ruban lumineux dans un séjour, avec appliques sur la terrasse",
   benefits: [
     "Éclairage adapté à chaque usage",
     "Vérification des commandes et variateurs",

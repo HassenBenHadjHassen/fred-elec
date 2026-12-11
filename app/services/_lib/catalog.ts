@@ -26,8 +26,8 @@ export const services: readonly Service[] = [
     summary:
       "Panne de courant, court-circuit ou disjoncteur qui saute ? J’interviens 24h/7j à Brive-la-Gaillarde et aux alentours.",
     image: {
-      src: "/assets/urgence_depannage.jpg",
-      alt: "Dépannage électrique d'urgence Brive-la-Gaillarde",
+      src: "/assets/services/depannage-electrique-urgence-equipement.webp",
+      alt: "Testeur de tension sous un tableau électrique",
     },
     action: { label: "Appeler immédiatement", href: "tel:0685277580" },
   },
@@ -48,7 +48,10 @@ export const services: readonly Service[] = [
     detailsLabel: "Découvrir la rénovation électrique",
     summary:
       "À Brive et aux alentours, je remplace les circuits, prises et interrupteurs vétustes de votre logement, pièce par pièce ou en totalité.",
-    image: { src: "/assets/renovation_electricite.jpg", alt: "Rénovation électrique Brive" },
+    image: {
+      src: "/assets/services/renovation-electrique-equipement.webp",
+      alt: "Prise double et interrupteur neufs dans une maison en pierre",
+    },
     action: { label: "Estimer mon projet", href: "/contact?subject=Renovation" },
   },
   {

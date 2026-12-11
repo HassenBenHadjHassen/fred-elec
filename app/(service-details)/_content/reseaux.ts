@@ -7,8 +7,7 @@ export const reseaux: ServiceLandingContent = {
     "Circuits dédiés, prises RJ45, baie de brassage ou interphone à Brive et alentours. Fred’ ELEC étudie les liaisons et prépare un devis pour vos usages.",
   intro:
     "Vous aménagez un bureau, équipez un atelier ou reprenez un réseau existant ? J’installe, selon le projet, les circuits qui alimentent vos équipements et les liaisons qui acheminent les données, l’interphonie ou les signaux d’alarme.",
-  heroAlt:
-    "Électricien raccordant un câble RJ45 à un panneau de brassage dans un local professionnel",
+  heroAlt: "Tableau électrique à côté d’un coffret de communication câblé en RJ45",
   benefits: [
     "Circuits de puissance adaptés aux équipements",
     "Prises RJ45 et coffrets de communication",

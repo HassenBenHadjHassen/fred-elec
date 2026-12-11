@@ -7,7 +7,7 @@ export const renovation: ServiceLandingContent = {
     "Rénovez l’électricité de votre logement à Brive et alentours avec Fred’ ELEC. Circuits, tableau, prises et rénovation par pièce. Demandez un devis détaillé.",
   intro:
     "Vous rénovez une cuisine, remaniez un appartement ou souhaitez remplacer des circuits vétustes ? J’examine ce qui peut être conservé, les protections à reprendre et les options de passage des câbles avant de chiffrer les travaux.",
-  heroAlt: "Électricien remplaçant une prise murale dans une maison ancienne en rénovation",
+  heroAlt: "Prise double et interrupteur neufs sur le mur rénové d’une maison en pierre",
   benefits: [
     "Rénovation complète ou par zone",
     "Choix du passage des câbles",

@@ -7,7 +7,7 @@ export const depannage: ServiceLandingContent = {
     "Panne de courant, prise chaude ou disjoncteur qui saute à Brive ? Fred’ ELEC recherche la cause et sécurise votre installation. Appelez le 06 85 27 75 80.",
   intro:
     "Une partie du logement n’a plus de courant, le disjoncteur retombe ou une prise chauffe ? Appelez Fred’ ELEC pour décrire la panne. Je vérifie le circuit en cause, je vous explique les travaux nécessaires et je rétablis l’alimentation dès que les conditions le permettent.",
-  heroAlt: "Électricien utilisant un testeur devant un tableau électrique résidentiel",
+  heroAlt: "Testeur de tension posé sous un tableau électrique résidentiel",
   benefits: ["Dépannage 24h/7j", "Recherche de la cause de la panne", "Brive et communes alentour"],
   presentation: {
     title: "Du premier symptôme à la remise en service",

@@ -7,7 +7,7 @@ export const conformite: ServiceLandingContent = {
     "Tableau à fusibles, terre absente ou anomalies sur un diagnostic à Brive ? Fred’ ELEC vérifie les protections et chiffre les travaux de mise en sécurité.",
   intro:
     "Un tableau ancien ou un diagnostic qui signale des anomalies ne vous dit pas toujours quels travaux engager. Je vérifie les protections, la mise à la terre et les circuits concernés, puis je vous indique les corrections à traiter en priorité.",
-  heroAlt: "Électricienne installant une protection différentielle dans un tableau résidentiel",
+  heroAlt: "Disjoncteurs et protections différentielles dans un tableau électrique résidentiel",
   benefits: [
     "Anomalies classées par priorité",
     "Vérification des protections et de la terre",
