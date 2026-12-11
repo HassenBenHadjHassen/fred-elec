@@ -14,7 +14,7 @@ export default function ServicesGrid() {
                 <div className="card-img-wrap">
                   <Image
                     src={service.image.src}
-                    alt=""
+                    alt={service.image.alt}
                     fill
                     sizes="(max-width: 767px) calc(100vw - 3rem), (max-width: 1024px) 46vw, (max-width: 1200px) 30vw, 360px"
                   />

@@ -2,12 +2,12 @@ import type { ServiceLandingContent } from "./types";
 
 export const installationNeuve: ServiceLandingContent = {
   heading: "Installation électrique neuve et extensions à Brive-la-Gaillarde",
-  metaTitle: "Installation électrique neuve à Brive | Fred’ ELEC",
+  metaTitle: "Installation électrique neuve à Brive – maisons et extensions",
   metaDescription:
-    "Construction ou extension près de Brive-la-Gaillarde ? Fred’ ELEC implante le tableau, les circuits et les prises. Consultez les repères de prix et préparez votre devis.",
+    "Pour une installation électrique neuve à Brive, faites poser vos circuits, prises et tableau. Demandez un devis au 06 85 27 75 80.",
   intro:
     "Une maison neuve, des combles aménagés ou un garage ont chacun leurs besoins électriques. J’établis l’implantation à partir de vos plans et de vos usages, puis je réalise le tableau, les circuits et les raccordements intérieurs en coordination avec le chantier.",
-  heroAlt: "Gaines et boîtiers électriques installés dans l’ossature d’une maison neuve",
+  heroAlt: "Gaines et boîtiers électriques dans une ossature en bois sous une fenêtre",
   benefits: [
     "Plan des prises et points lumineux",
     "Circuits adaptés à vos équipements",

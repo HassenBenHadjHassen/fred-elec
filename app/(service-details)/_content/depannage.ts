@@ -2,9 +2,9 @@ import type { ServiceLandingContent } from "./types";
 
 export const depannage: ServiceLandingContent = {
   heading: "Dépannage électrique d’urgence à Brive-la-Gaillarde",
-  metaTitle: "Dépannage électrique d’urgence à Brive | Fred’ ELEC",
+  metaTitle: "Dépannage électrique d’urgence à Brive-la-Gaillarde 24 h/24",
   metaDescription:
-    "Panne de courant, prise chaude ou disjoncteur qui saute à Brive ? Fred’ ELEC recherche la cause et sécurise votre installation. Appelez le 06 85 27 75 80.",
+    "Dépannage électrique d’urgence à Brive-la-Gaillarde pour une panne, une prise qui chauffe ou un disjoncteur qui saute. Appelez le 06 85 27 75 80.",
   intro:
     "Une partie du logement n’a plus de courant, le disjoncteur retombe ou une prise chauffe ? Appelez Fred’ ELEC pour décrire la panne. Je vérifie le circuit en cause, je vous explique les travaux nécessaires et je rétablis l’alimentation dès que les conditions le permettent.",
   heroAlt: "Testeur de tension posé sous un tableau électrique résidentiel",

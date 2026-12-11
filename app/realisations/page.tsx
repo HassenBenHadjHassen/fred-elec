@@ -1,10 +1,18 @@
 import Link from "next/link";
 import StructuredData from "@/app/_components/structured-data";
-import structuredData from "./structured-data.json";
+import { pageImages } from "@/app/_lib/page-images";
+import { pageStructuredData } from "@/app/_lib/page-structured-data";
 import ProjectGallery from "./ProjectGallery";
 import styles from "./gallery.module.css";
 
 export { metadata } from "./metadata";
+
+const structuredData = pageStructuredData({
+  path: "/realisations",
+  name: "Réalisations",
+  type: "CollectionPage",
+  image: pageImages.projects.url,
+});
 
 export default function ProjectsPage() {
   return (

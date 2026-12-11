@@ -2,9 +2,9 @@ import type { ServiceLandingContent } from "./types";
 
 export const conformite: ServiceLandingContent = {
   heading: "Mise en sécurité et conformité électrique à Brive-la-Gaillarde",
-  metaTitle: "Mise en conformité électrique à Brive | Fred’ ELEC",
+  metaTitle: "Mise en conformité électrique à Brive – tableau et protections",
   metaDescription:
-    "Tableau à fusibles, terre absente ou anomalies sur un diagnostic à Brive ? Fred’ ELEC vérifie les protections et chiffre les travaux de mise en sécurité.",
+    "Pour une mise en conformité électrique à Brive, faites vérifier la terre, le tableau et les protections. Demandez un devis au 06 85 27 75 80.",
   intro:
     "Un tableau ancien ou un diagnostic qui signale des anomalies ne vous dit pas toujours quels travaux engager. Je vérifie les protections, la mise à la terre et les circuits concernés, puis je vous indique les corrections à traiter en priorité.",
   heroAlt: "Disjoncteurs et protections différentielles dans un tableau électrique résidentiel",

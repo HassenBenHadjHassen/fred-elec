@@ -4,7 +4,7 @@ import { siteUrl } from "./_lib/page-metadata";
 export default function robots(): MetadataRoute.Robots {
   return {
     rules: [
-      { userAgent: "*", allow: "/", disallow: "/cgv" },
+      { userAgent: "*", allow: "/" },
       { userAgent: "GPTBot", allow: "/" },
       { userAgent: "OAI-SearchBot", allow: "/" },
     ],

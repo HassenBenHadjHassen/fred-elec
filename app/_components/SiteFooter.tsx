@@ -12,7 +12,7 @@ export function SiteFooter() {
               <Link href="/" aria-label="Fred&#x27; ELEC — Accueil">
                 <Image
                   src="/assets/dark_logo.svg"
-                  alt="Fred&#x27; ELEC"
+                  alt=""
                   width="120"
                   height="32"
                   loading="eager"
@@ -31,7 +31,7 @@ export function SiteFooter() {
             </div>
           </div>
           <div className="footer-col">
-            <h3>Nos Prestations</h3>
+            <h2>Nos Prestations</h2>
             <ul>
               <li>
                 <Link href="/depannage-electrique-urgence">Dépannage électrique d’urgence</Link>
@@ -51,7 +51,7 @@ export function SiteFooter() {
             </ul>
           </div>
           <div className="footer-col">
-            <h3>Navigation</h3>
+            <h2>Navigation</h2>
             <ul>
               <li>
                 <Link href="/">Accueil</Link>
@@ -74,7 +74,7 @@ export function SiteFooter() {
             </ul>
           </div>
           <div className="footer-col">
-            <h3>Coordonnées</h3>
+            <h2>Coordonnées</h2>
             <ul className="footer-contact-list">
               <li className="contact-item">
                 <svg className="footer-icon" fill="none" viewBox="0 0 24 24" stroke="currentColor">
@@ -133,7 +133,7 @@ export function SiteFooter() {
               <HomeCredit />
             </span>
             <span className="footer-siret">
-              SIRET : 104 045 182 R.C.S. Brive · SASU au capital de 1 000 €
+              SIREN : 104 045 182 R.C.S. Brive · SASU au capital de 1 000 €
             </span>
           </div>
           <nav className="footer-legal" aria-label="Liens juridiques">

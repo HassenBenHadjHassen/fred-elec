@@ -1,4 +1,6 @@
 import type { Metadata } from "next";
+import business from "@/app/structured-data.json";
+import { businessLogo } from "./page-images";
 
 export const siteUrl = "https://fredelec.pro";
 
@@ -8,10 +10,12 @@ type PageMetadata = {
   description: string;
   openGraphTitle: string;
   openGraphDescription: string;
+  image?: { url: string; alt: string };
   index: boolean;
 };
 
 export function pageMetadata(page: PageMetadata): Metadata {
+  const image = page.image ?? businessLogo;
   return {
     title: page.title,
     description: page.description,
@@ -20,8 +24,15 @@ export function pageMetadata(page: PageMetadata): Metadata {
     openGraph: {
       title: page.openGraphTitle,
       description: page.openGraphDescription,
-      images: ["/assets/logo.png"],
+      url: page.path,
+      siteName: business.name,
+      locale: "fr_FR",
+      images: [image],
       type: "website",
+    },
+    twitter: {
+      card: page.image ? "summary_large_image" : "summary",
+      images: [image],
     },
   };
 }

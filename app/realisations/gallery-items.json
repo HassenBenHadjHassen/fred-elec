@@ -30,7 +30,7 @@
       "category": "tableaux",
       "src": "/assets/Maison_neuve2.jpg",
       "size": [2674, 4000],
-      "alt": "Tableau électrique neuf — maison neuve à Brive-la-Gaillarde",
+      "alt": "Tableau électrique ouvert avec des gaines apparentes au bas du mur",
       "label": "Tableaux & Sécurisation",
       "title": "Tableau complet résidentiel",
       "city": "Brive-la-Gaillarde"
@@ -38,8 +38,8 @@
     {
       "category": "reseaux",
       "src": "/assets/TGBT.jpg",
-      "size": [4000, 2252],
-      "alt": "TGBT industriel Schneider installé en Corrèze",
+      "size": [2252, 4000],
+      "alt": "Armoire électrique de puissance à plusieurs panneaux avec pictogrammes de danger",
       "label": "Industriel & Réseaux",
       "title": "TGBT de puissance Schneider",
       "city": "Zone Ouest, Brive"
@@ -47,8 +47,8 @@
     {
       "category": "tableaux",
       "src": "/assets/Divisionnaire.jpg",
-      "size": [4000, 2252],
-      "alt": "Tableau divisionnaire de distribution professionnelle",
+      "size": [2252, 4000],
+      "alt": "Coffret de distribution avec plusieurs rangées de protections et des gaines bleues à droite",
       "label": "Tableaux & Sécurisation",
       "title": "Tableau de distribution secondaire",
       "city": "Malemort-sur-Corrèze"
@@ -57,7 +57,7 @@
       "category": "neuve",
       "src": "/assets/Maison_neuve.jpg",
       "size": [2346, 2346],
-      "alt": "Distribution des gaines et pieuvre électrique",
+      "alt": "Gros plan sur les disjoncteurs et les câbles d’un tableau électrique ouvert",
       "label": "Installations Neuves",
       "title": "Passage des gaines sous-dalle",
       "city": "Ussac"
@@ -65,8 +65,8 @@
     {
       "category": "renovation",
       "src": "/assets/Réno.jpg",
-      "size": [2000, 1126],
-      "alt": "Rénovation tableau électrique ancien",
+      "size": [1126, 2000],
+      "alt": "Tableau électrique ouvert avec des rangées de disjoncteurs et un compteur en dessous",
       "label": "Rénovations",
       "title": "Mise en sécurité tableau ancien",
       "city": "Tulle"
@@ -75,7 +75,7 @@
       "category": "renovation",
       "src": "/assets/renovation_electricite.jpg",
       "size": [1024, 1024],
-      "alt": "Remplacement câblage électrique vétuste",
+      "alt": "Mains gantées manipulant des fils à la sortie d’un mur ouvert",
       "label": "Rénovations",
       "title": "Remplacement câblage vétuste",
       "city": "Brive-la-Gaillarde"
@@ -84,7 +84,7 @@
       "category": "led",
       "src": "/assets/eclairage_led.jpg",
       "size": [1024, 1024],
-      "alt": "Installation éclairage LED intérieur",
+      "alt": "Spots encastrés au plafond et étagères éclairées dans un salon",
       "label": "Éclairage LED",
       "title": "Éclairage LED encastré salon",
       "city": "Malemort"

@@ -23,7 +23,7 @@ export default function ServicesPreview() {
               <div className="card-img-wrap">
                 <Image
                   src="/assets/urgence_depannage.jpg"
-                  alt="Dépannage électrique d&#x27;urgence Brive"
+                  alt="Électricien à la lampe frontale devant un tableau électrique ouvert"
                   loading="lazy"
                   width={1024}
                   height={1024}
@@ -59,7 +59,7 @@ export default function ServicesPreview() {
               <div className="card-img-wrap">
                 <Image
                   src="/assets/Maison_neuve2.jpg"
-                  alt="Installation neuve complète"
+                  alt="Tableau électrique ouvert avec des gaines apparentes au bas du mur"
                   loading="lazy"
                   width={2674}
                   height={4000}
@@ -95,7 +95,7 @@ export default function ServicesPreview() {
               <div className="card-img-wrap">
                 <Image
                   src="/assets/renovation_electricite.jpg"
-                  alt="Rénovation électrique"
+                  alt=""
                   loading="lazy"
                   width={1024}
                   height={1024}

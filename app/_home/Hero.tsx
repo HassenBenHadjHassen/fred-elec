@@ -6,7 +6,7 @@ export default function Hero() {
     <section className="hero" aria-label="Accueil Fred&#x27; ELEC">
       <Image
         src="/assets/Maison_neuve.jpg"
-        alt="Artisan Électricien Brive"
+        alt=""
         className="hero-bg-img"
         width={2346}
         height={2346}

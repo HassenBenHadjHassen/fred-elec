@@ -23,10 +23,10 @@ export default function ProjectsPreview() {
             <div className="portfolio-card aspect-3-4">
               <Image
                 src="/assets/Réno.jpg"
-                alt="Mise en sécurité tableau"
+                alt="Tableau électrique ouvert avec des rangées de disjoncteurs et un compteur en dessous"
                 loading="lazy"
-                width={2000}
-                height={1126}
+                width={1126}
+                height={2000}
                 unoptimized
               />
               <div className="portfolio-overlay">
@@ -37,7 +37,7 @@ export default function ProjectsPreview() {
             <div className="portfolio-card aspect-3-4">
               <Image
                 src="/assets/Maison_neuve.jpg"
-                alt="Installation neuve"
+                alt="Gros plan sur les disjoncteurs et les câbles d’un tableau électrique ouvert"
                 loading="lazy"
                 width={2346}
                 height={2346}
@@ -51,7 +51,7 @@ export default function ProjectsPreview() {
             <div className="portfolio-card aspect-3-4">
               <Image
                 src="/assets/renovation_electricite.jpg"
-                alt="Rénovation câblage électrique"
+                alt="Mains gantées manipulant des fils à la sortie d’un mur ouvert"
                 loading="lazy"
                 width={1024}
                 height={1024}

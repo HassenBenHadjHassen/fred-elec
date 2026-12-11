@@ -2,9 +2,9 @@ import type { ServiceLandingContent } from "./types";
 
 export const reseaux: ServiceLandingContent = {
   heading: "Courant fort, courant faible et réseau RJ45 à Brive",
-  metaTitle: "Courant fort, courant faible et RJ45 à Brive | Fred’ ELEC",
+  metaTitle: "Courant fort et courant faible à Brive – circuits et réseau RJ45",
   metaDescription:
-    "Circuits dédiés, prises RJ45, baie de brassage ou interphone à Brive et alentours. Fred’ ELEC étudie les liaisons et prépare un devis pour vos usages.",
+    "Travaux de courant fort et courant faible à Brive pour vos circuits dédiés, prises RJ45 et interphones. Demandez un devis au 06 85 27 75 80.",
   intro:
     "Vous aménagez un bureau, équipez un atelier ou reprenez un réseau existant ? J’installe, selon le projet, les circuits qui alimentent vos équipements et les liaisons qui acheminent les données, l’interphonie ou les signaux d’alarme.",
   heroAlt: "Tableau électrique à côté d’un coffret de communication câblé en RJ45",

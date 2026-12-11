@@ -1,8 +1,16 @@
 import StructuredData from "@/app/_components/structured-data";
+import { pageImages } from "@/app/_lib/page-images";
+import { pageStructuredData } from "@/app/_lib/page-structured-data";
 import ServicesGrid from "./ServicesGrid";
-import structuredData from "./structured-data.json";
 
 export { metadata } from "./metadata";
+
+const structuredData = pageStructuredData({
+  path: "/services",
+  name: "Services",
+  type: "CollectionPage",
+  image: pageImages.services.url,
+});
 
 export default function ServicesPage() {
   return (

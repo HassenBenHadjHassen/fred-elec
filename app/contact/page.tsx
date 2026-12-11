@@ -1,10 +1,16 @@
 import StructuredData from "@/app/_components/structured-data";
-import structuredData from "./structured-data.json";
+import { pageStructuredData } from "@/app/_lib/page-structured-data";
 import ContactForm from "./ContactForm";
 import FaqAccordion from "./FaqAccordion";
 import faqItems from "./faq-items.json";
 
 export { metadata } from "./metadata";
+
+const structuredData = pageStructuredData({
+  path: "/contact",
+  name: "Contact & Devis",
+  type: "ContactPage",
+});
 
 const subjectOptions = new Map([
   ["Neuf", "Installation Neuve"],

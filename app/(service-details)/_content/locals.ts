@@ -6,12 +6,12 @@ const [malemort, saintPantaleon] = localElectricians;
 export const localContent: Record<LocalElectricianSlug, ServiceLandingContent> = {
   [malemort.slug]: {
     heading: "Électricien à Malemort",
-    metaTitle: "Électricien à Malemort (19360) | Fred’ ELEC",
+    metaTitle: "Électricien à Malemort – dépannage, tableaux et prises",
     metaDescription:
-      "Fred’ ELEC intervient depuis Brive à Malemort-sur-Corrèze et Venarsal pour vos pannes, tableaux, rénovations et aménagements de locaux. Demandez un devis.",
+      "Électricien à Malemort, Fred’ ELEC dépanne vos circuits, sécurise votre tableau et ajoute des prises pour vos locaux. Appelez le 06 85 27 75 80.",
     intro:
       "Un disjoncteur retombe dans votre logement ou votre commerce a besoin de prises et de circuits supplémentaires ? Depuis Brive, j’interviens à Malemort-sur-Corrèze et à Venarsal pour rechercher une panne, sécuriser un tableau ou adapter votre installation.",
-    heroAlt: "Tableau électrique et prises murales dans un local commercial",
+    heroAlt: "Tableau électrique et deux prises murales côte à côte",
     benefits: [
       "Déplacement à Malemort-sur-Corrèze et à Venarsal",
       "Dépannage 24h/7j",
@@ -173,12 +173,12 @@ export const localContent: Record<LocalElectricianSlug, ServiceLandingContent> =
   },
   [saintPantaleon.slug]: {
     heading: "Électricien à Saint-Pantaléon-de-Larche",
-    metaTitle: "Électricien à Saint-Pantaléon-de-Larche | Fred’ ELEC",
+    metaTitle: "Électricien à Saint-Pantaléon-de-Larche – garage et éclairage",
     metaDescription:
-      "Fred’ ELEC intervient à Saint-Pantaléon-de-Larche pour dépanner votre installation, alimenter un garage ou une extension et poser un éclairage extérieur.",
+      "Électricien à Saint-Pantaléon-de-Larche pour équiper un garage, éclairer une allée ou réparer un circuit extérieur. Appelez le 06 85 27 75 80.",
     intro:
       "Vous aménagez un garage à Bernou, ajoutez un éclairage extérieur au Roc ou constatez une panne dans le bourg ? Basé à Brive, j’interviens à Saint-Pantaléon-de-Larche pour contrôler vos circuits et préparer les liaisons adaptées à votre projet.",
-    heroAlt: "Tableau divisionnaire et prise étanche à l’entrée d’un garage",
+    heroAlt: "Coffret électrique et conduits apparents sur le mur d’un garage",
     benefits: [
       "Maisons, extensions et dépendances",
       "Étude de l’alimentation et du parcours des câbles",
@@ -210,11 +210,11 @@ export const localContent: Record<LocalElectricianSlug, ServiceLandingContent> =
       references: [
         {
           name: "Secteurs de la commune · Rapport du PLU",
-          href: "https://www.st-pantaleon-larche.correze.net/data/uploads/20211708/1._Rapport_de_presentation.pdf#page=145",
+          href: "https://piece-jointe-carto.developpement-durable.gouv.fr/DEPT019A/Doc_urba/19229_rapport_20211118.pdf#page=147",
         },
         {
-          name: "Zonage de la Vézère · Préfecture de la Corrèze",
-          href: "https://www.correze.gouv.fr/Action-de-l-Etat/Securite-et-protection-des-populations/Securite-Civile/Risques-naturels-et-technologiques/Risque-Inondation/PPRI-approuves/Plan-de-prevention-du-risque-inondation-Vezere",
+          name: "Zonage de la Vézère · Géorisques",
+          href: "https://www.georisques.gouv.fr/DICRIM/19229#page=14",
         },
       ],
     },

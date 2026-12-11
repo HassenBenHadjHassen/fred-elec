@@ -1,14 +1,16 @@
 import StructuredData from "@/app/_components/structured-data";
-import structuredData from "./structured-data.json";
+import { pageStructuredData } from "@/app/_lib/page-structured-data";
 
 export { metadata } from "./metadata";
 
+const structuredData = pageStructuredData({ path: "/cgv", name: "CGV et Mentions Légales" });
+
 export default function LegalPage() {
   return (
-    <>
+    <main>
       <StructuredData data={structuredData} />
       <LegalContent />
-    </>
+    </main>
   );
 }
 
@@ -276,7 +278,7 @@ function LegalContent() {
             Le présent site internet, accessible à l&apos;adresse{" "}
             <a href="https://fredelec.pro/">www.fredelec.pro</a>, est édité par l&apos;entreprise{" "}
             <strong>FRED ELEC</strong>, SASU au capital de 1 000 €, immatriculée au Registre du
-            Commerce et des Sociétés de Brive sous le numéro SIRET 104 045 182, dont le siège social
+            Commerce et des Sociétés de Brive sous le numéro SIREN 104 045 182, dont le siège social
             est sis 12 rue Abbé Charles LAIR, 19100 Brive-la-Gaillarde.
           </p>
           <h3>2. Responsable de publication</h3>

@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { pageMetadata, siteUrl } from "@/app/_lib/page-metadata";
+import { businessReference, pageStructuredData } from "@/app/_lib/page-structured-data";
 import business from "@/app/structured-data.json";
 import type { LandingSubject, ServiceLandingContent } from "../_content/types";
 
@@ -8,70 +9,40 @@ export function serviceHeroPath(service: LandingSubject) {
 }
 
 export function serviceMetadata(service: LandingSubject, content: ServiceLandingContent): Metadata {
-  const metadata = pageMetadata({
+  return pageMetadata({
     path: `/${service.slug}`,
     title: content.metaTitle,
     description: content.metaDescription,
     openGraphTitle: content.metaTitle,
     openGraphDescription: content.metaDescription,
+    image: { url: serviceHeroPath(service), alt: content.heroAlt },
     index: true,
   });
-
-  return {
-    ...metadata,
-    openGraph: {
-      ...metadata.openGraph,
-      images: [{ url: serviceHeroPath(service), alt: content.heroAlt }],
-    },
-  };
 }
 
 export function serviceStructuredData(service: LandingSubject, content: ServiceLandingContent) {
-  const url = `${siteUrl}/${service.slug}`;
-  const providerId = `${siteUrl}/#fred-elec`;
+  const path = `/${service.slug}`;
+  const url = new URL(path, siteUrl).href;
+  const image = serviceHeroPath(service);
   const serviceArea = service.locality
-    ? [
-        {
-          "@type": "City",
-          name: service.locality.name,
-          containedInPlace: { "@type": "AdministrativeArea", name: business.address.addressRegion },
-        },
-      ]
+    ? [{ "@type": "City", name: service.locality.name }]
     : business.areaServed;
 
-  return {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "ElectricalContractor",
-        "@id": providerId,
-        name: business.name,
-        url: business.url,
-        logo: business.logo,
-        telephone: business.telephone,
-        email: business.email,
-        address: business.address,
-        areaServed: business.areaServed,
-      },
-      {
-        "@type": "Service",
-        "@id": `${url}#service`,
-        url,
-        name: content.heading,
-        description: content.metaDescription,
-        serviceType: service.locality ? "Dépannage et travaux électriques" : service.title,
-        image: `${siteUrl}${serviceHeroPath(service)}`,
-        provider: { "@id": providerId },
-        areaServed: serviceArea,
-      },
-      {
-        "@type": "BreadcrumbList",
-        itemListElement: [
-          { "@type": "ListItem", position: 1, name: "Accueil", item: `${siteUrl}/` },
-          { "@type": "ListItem", position: 2, name: "Services", item: `${siteUrl}/services` },
-          { "@type": "ListItem", position: 3, name: service.title, item: url },
-        ],
-      },
-    ],
-  };
+  return pageStructuredData({
+    path,
+    name: service.title,
+    image,
+    parent: { path: "/services", name: "Services" },
+    service: {
+      "@type": "Service",
+      "@id": `${url}#service`,
+      url,
+      name: content.heading,
+      description: content.intro,
+      serviceType: service.locality ? "Dépannage et travaux électriques" : service.title,
+      image: new URL(image, siteUrl).href,
+      provider: businessReference,
+      areaServed: serviceArea,
+    },
+  });
 }

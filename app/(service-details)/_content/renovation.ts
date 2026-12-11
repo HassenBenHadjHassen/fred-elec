@@ -2,12 +2,12 @@ import type { ServiceLandingContent } from "./types";
 
 export const renovation: ServiceLandingContent = {
   heading: "Rénovation électrique de maison ou d’appartement à Brive",
-  metaTitle: "Rénovation électrique à Brive | Fred’ ELEC",
+  metaTitle: "Rénovation électrique à Brive – maison et appartement",
   metaDescription:
-    "Rénovez l’électricité de votre logement à Brive et alentours avec Fred’ ELEC. Circuits, tableau, prises et rénovation par pièce. Demandez un devis détaillé.",
+    "Pour votre rénovation électrique à Brive, faites reprendre le tableau, les circuits ou les prises. Parlez de vos travaux au 06 85 27 75 80.",
   intro:
     "Vous rénovez une cuisine, remaniez un appartement ou souhaitez remplacer des circuits vétustes ? J’examine ce qui peut être conservé, les protections à reprendre et les options de passage des câbles avant de chiffrer les travaux.",
-  heroAlt: "Prise double et interrupteur neufs sur le mur rénové d’une maison en pierre",
+  heroAlt: "Prise double et interrupteur à côté d’un encadrement en pierre",
   benefits: [
     "Rénovation complète ou par zone",
     "Choix du passage des câbles",

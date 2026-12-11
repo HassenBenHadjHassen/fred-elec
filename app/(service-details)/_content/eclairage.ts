@@ -2,9 +2,9 @@ import type { ServiceLandingContent } from "./types";
 
 export const eclairage: ServiceLandingContent = {
   heading: "Installation d’éclairage LED intérieur et extérieur à Brive",
-  metaTitle: "Éclairage LED intérieur et extérieur à Brive | Fred’ ELEC",
+  metaTitle: "Éclairage LED intérieur et extérieur à Brive – pose et devis",
   metaDescription:
-    "Spots LED, éclairage de cuisine, terrasse ou projecteurs à détection près de Brive. Fred’ ELEC étudie l’implantation, la commande et le devis de pose.",
+    "Faites poser votre éclairage LED intérieur et extérieur à Brive, des spots de cuisine aux projecteurs. Demandez un devis au 06 85 27 75 80.",
   intro:
     "Je conçois et installe l’éclairage LED en fonction de l’usage de chaque zone. Une table à éclairer, un plan de travail et une allée ont besoin de points lumineux, de commandes et de protections différents.",
   heroAlt: "Spots LED et ruban lumineux dans un séjour, avec appliques sur la terrasse",

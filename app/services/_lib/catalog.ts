@@ -38,7 +38,10 @@ export const services: readonly Service[] = [
     detailsLabel: "Découvrir les installations électriques neuves",
     summary:
       "À Brive et aux alentours, je réalise le réseau électrique de votre maison neuve ou de votre extension, du schéma au raccordement.",
-    image: { src: "/assets/Maison_neuve.jpg", alt: "Installation électrique neuve" },
+    image: {
+      src: "/assets/Maison_neuve.jpg",
+      alt: "Disjoncteurs et câbles dans un tableau électrique ouvert",
+    },
     action: { label: "Demander un devis", href: "/contact?subject=Neuf" },
   },
   {
@@ -50,7 +53,7 @@ export const services: readonly Service[] = [
       "À Brive et aux alentours, je remplace les circuits, prises et interrupteurs vétustes de votre logement, pièce par pièce ou en totalité.",
     image: {
       src: "/assets/services/renovation-electrique-equipement.webp",
-      alt: "Prise double et interrupteur neufs dans une maison en pierre",
+      alt: "Prise double et interrupteur à côté d’un encadrement en pierre",
     },
     action: { label: "Estimer mon projet", href: "/contact?subject=Renovation" },
   },
@@ -61,7 +64,10 @@ export const services: readonly Service[] = [
     detailsLabel: "Découvrir la mise aux normes électriques",
     summary:
       "À Brive et aux alentours, je vérifie votre mise à la terre et sécurise votre tableau électrique selon la norme NF C 15-100.",
-    image: { src: "/assets/Maison_neuve2.jpg", alt: "Remplacement tableau électrique" },
+    image: {
+      src: "/assets/Maison_neuve2.jpg",
+      alt: "Tableau électrique ouvert avec des gaines apparentes au bas du mur",
+    },
     action: { label: "Faire tester mon réseau", href: "/contact?subject=Conformite" },
   },
   {
@@ -71,7 +77,10 @@ export const services: readonly Service[] = [
     detailsLabel: "En savoir plus sur l’éclairage LED",
     summary:
       "Spots encastrés, rubans LED et projecteurs à détection pour vos pièces, bureaux, terrasses et jardins à Brive et aux alentours.",
-    image: { src: "/assets/eclairage_led.jpg", alt: "Éclairage LED salon intérieur moderne" },
+    image: {
+      src: "/assets/eclairage_led.jpg",
+      alt: "Spots encastrés au plafond et étagères éclairées dans un salon",
+    },
     action: { label: "Étudier mon projet LED", href: "/contact?subject=Eclairage" },
   },
   {
@@ -82,7 +91,10 @@ export const services: readonly Service[] = [
     detailsLabel: "Découvrir les réseaux de courant fort et faible",
     summary:
       "À Brive et aux alentours, j’installe les circuits de puissance, les prises RJ45 et le câblage d’alarme ou d’interphonie.",
-    image: { src: "/assets/TGBT.jpg", alt: "Tableau de communication réseau" },
+    image: {
+      src: "/assets/TGBT.jpg",
+      alt: "Armoire électrique de puissance à plusieurs panneaux avec pictogrammes de danger",
+    },
     action: { label: "Demander conseil", href: "/contact?subject=VDI" },
   },
 ];

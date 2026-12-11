@@ -12,7 +12,7 @@ export default function About() {
               <div className="about-img-frame">
                 <Image
                   src="/assets/electricien_artisan.jpg"
-                  alt="Artisan électricien en plein câblage à Brive-la-Gaillarde"
+                  alt="Électricien travaillant sur le câblage d’un tableau ouvert"
                   width={1024}
                   height={1024}
                   loading="eager"

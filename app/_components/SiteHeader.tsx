@@ -89,7 +89,7 @@ export default function SiteHeader({ links }: { links: HeaderLinks }) {
           >
             <Image
               src="/assets/logo.png"
-              alt="Fred&#x27; ELEC"
+              alt=""
               width="90"
               height="34"
               loading="eager"
