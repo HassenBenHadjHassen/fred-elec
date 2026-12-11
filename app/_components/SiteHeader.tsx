@@ -4,37 +4,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState, useSyncExternalStore } from "react";
-
-const navigation = [
-  { href: "/", label: "Accueil" },
-  { href: "/services", label: "Nos Services" },
-  { href: "/realisations", label: "Réalisations" },
-  { href: "/contact", label: "Contact", drawerLabel: "Contact & Devis" },
-];
-
-function NavigationLinks({
-  inDrawer = false,
-  onNavigate,
-}: {
-  inDrawer?: boolean;
-  onNavigate?: () => void;
-}) {
-  const pathname = usePathname();
-  const links = inDrawer ? [...navigation, { href: "/cgv", label: "CGV" }] : navigation;
-
-  return links.map(({ href, label, drawerLabel }) => (
-    <li key={href}>
-      <Link
-        href={href}
-        className={pathname === href ? "active" : undefined}
-        aria-current={pathname === href ? "page" : undefined}
-        onNavigate={onNavigate}
-      >
-        {inDrawer ? (drawerLabel ?? label) : label}
-      </Link>
-    </li>
-  ));
-}
+import HeaderNavigation, { type HeaderLinks } from "./HeaderNavigation";
 
 function subscribeToScroll(update: () => void) {
   window.addEventListener("scroll", update, { passive: true });
@@ -49,11 +19,12 @@ function initialScroll() {
   return false;
 }
 
-export default function SiteHeader() {
+export default function SiteHeader({ links }: { links: HeaderLinks }) {
   const pathname = usePathname();
   const [open, setOpen] = useState(false);
   const openButton = useRef<HTMLButtonElement>(null);
   const closeButton = useRef<HTMLButtonElement>(null);
+  const drawerPhone = useRef<HTMLAnchorElement>(null);
   const scrolled = useSyncExternalStore(subscribeToScroll, hasScrolled, initialScroll);
   const headerClass = scrolled ? "site-header scrolled" : "site-header";
   const drawerClass = open ? "mobile-drawer open" : "mobile-drawer";
@@ -80,6 +51,17 @@ export default function SiteHeader() {
 
     function onKeyDown(event: KeyboardEvent) {
       if (event.key === "Escape") closeDrawer();
+      if (event.key !== "Tab") return;
+
+      const first = closeButton.current;
+      const last = drawerPhone.current;
+      if (event.shiftKey && document.activeElement === first && last) {
+        event.preventDefault();
+        last.focus();
+      } else if (!event.shiftKey && document.activeElement === last && first) {
+        event.preventDefault();
+        first.focus();
+      }
     }
 
     window.addEventListener("resize", onResize);
@@ -110,9 +92,7 @@ export default function SiteHeader() {
             />
           </Link>
           <nav className="nav-desktop" aria-label="Navigation principale">
-            <ul className="nav-links" role="list">
-              <NavigationLinks />
-            </ul>
+            <HeaderNavigation key={pathname} links={links} />
           </nav>
           <div className="nav-actions">
             <Link href="/contact" className="btn-nav-cta">
@@ -134,7 +114,14 @@ export default function SiteHeader() {
           </div>
         </div>
       </header>
-      <div id="mobileDrawer" className={drawerClass} inert={!open}>
+      <div
+        id="mobileDrawer"
+        className={drawerClass}
+        inert={!open}
+        role="dialog"
+        aria-modal="true"
+        aria-label="Menu mobile"
+      >
         <div className="drawer-inner">
           <div className="drawer-header">
             <Image
@@ -164,11 +151,21 @@ export default function SiteHeader() {
               </svg>
             </button>
           </div>
-          <ul className="drawer-links" role="list">
-            <NavigationLinks inDrawer onNavigate={closeDrawer} />
-          </ul>
+          <nav className="drawer-nav" aria-label="Navigation mobile">
+            <HeaderNavigation
+              key={`${pathname}-${open}`}
+              links={links}
+              inDrawer
+              onNavigate={closeDrawer}
+            />
+          </nav>
           <div className="drawer-footer">
-            <a href="tel:0685277580" className="btn-drawer-phone" onClick={closeDrawer}>
+            <a
+              href="tel:0685277580"
+              className="btn-drawer-phone"
+              onClick={closeDrawer}
+              ref={drawerPhone}
+            >
               <svg
                 width="18"
                 height="18"

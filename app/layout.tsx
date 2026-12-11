@@ -1,11 +1,13 @@
 import type { Metadata, Viewport } from "next";
 import type { ReactNode } from "react";
+import { localElectricians } from "./(service-details)/_content/localities";
 import { FloatingCall } from "./_components/FloatingCall";
 import ScrollReveal from "./_components/ScrollReveal";
 import { SiteFooter } from "./_components/SiteFooter";
 import SiteHeader from "./_components/SiteHeader";
 import { TopBar } from "./_components/TopBar";
 import { siteUrl } from "./_lib/page-metadata";
+import { services } from "./services/_lib/catalog";
 import "./globals.css";
 
 export const metadata: Metadata = {
@@ -35,6 +37,17 @@ export const viewport: Viewport = {
   themeColor: "#ffffff",
 };
 
+const headerLinks = {
+  services: [
+    { href: "/services", label: "Tous les services" },
+    ...services.map(({ slug, title }) => ({ href: `/${slug}`, label: title })),
+  ],
+  zones: localElectricians.map(({ slug, locality }) => ({
+    href: `/${slug}`,
+    label: locality.name,
+  })),
+};
+
 export default function RootLayout({ children }: { children: ReactNode }) {
   return (
     <html lang="fr">
@@ -50,7 +63,7 @@ export default function RootLayout({ children }: { children: ReactNode }) {
       </head>
       <body className="antialiased">
         <TopBar />
-        <SiteHeader />
+        <SiteHeader links={headerLinks} />
         {children}
         <SiteFooter />
         <FloatingCall />
